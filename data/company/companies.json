@@ -1114,7 +1114,7 @@
     "created_at": "2020-05-09T14:25:28.845Z",
     "updated_at": "2020-05-09T14:25:28.847Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VAS",
     "market_capacity": "4696800000.000"
   }
@@ -1394,7 +1394,7 @@
     "created_at": "2020-05-09T14:25:28.946Z",
     "updated_at": "2020-05-09T14:25:28.948Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:STW",
     "market_capacity": "3297080000.000"
   }
@@ -2122,7 +2122,7 @@
     "created_at": "2020-05-09T14:25:29.949Z",
     "updated_at": "2020-05-09T14:25:29.951Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IOO",
     "market_capacity": "1755560000.000"
   }
@@ -2752,7 +2752,7 @@
     "created_at": "2020-05-09T14:25:30.199Z",
     "updated_at": "2020-05-09T14:25:30.201Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VHY",
     "market_capacity": "1158560000.000"
   }
@@ -2850,7 +2850,7 @@
     "created_at": "2020-05-09T14:25:30.546Z",
     "updated_at": "2020-05-09T14:25:30.548Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IAF",
     "market_capacity": "1117450000.000"
   }
@@ -3130,7 +3130,7 @@
     "created_at": "2020-05-09T14:25:30.638Z",
     "updated_at": "2020-05-09T14:25:30.639Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MVW",
     "market_capacity": "956198000.000"
   }
@@ -3662,7 +3662,7 @@
     "created_at": "2020-05-09T14:25:31.158Z",
     "updated_at": "2020-05-09T14:25:31.160Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:LSF",
     "market_capacity": "707361000.000"
   }
@@ -3858,7 +3858,7 @@
     "created_at": "2020-05-09T14:25:31.223Z",
     "updated_at": "2020-05-09T14:25:31.225Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:HM1",
     "market_capacity": "648000000.000"
   }
@@ -3928,7 +3928,7 @@
     "created_at": "2020-05-09T14:25:31.248Z",
     "updated_at": "2020-05-09T14:25:31.250Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IEM",
     "market_capacity": "640440000.000"
   }
@@ -4292,7 +4292,7 @@
     "created_at": "2020-05-09T14:25:31.707Z",
     "updated_at": "2020-05-09T14:25:31.709Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MICH",
     "market_capacity": "553965000.000"
   }
@@ -4362,7 +4362,7 @@
     "created_at": "2020-05-09T14:25:31.732Z",
     "updated_at": "2020-05-09T14:25:31.734Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SFY",
     "market_capacity": "533412000.000"
   }
@@ -4418,7 +4418,7 @@
     "created_at": "2020-05-09T14:25:31.752Z",
     "updated_at": "2020-05-09T14:25:31.754Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IAA",
     "market_capacity": "510001000.000"
   }
@@ -4432,7 +4432,7 @@
     "created_at": "2020-05-09T14:25:31.757Z",
     "updated_at": "2020-05-09T14:25:31.758Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IEU",
     "market_capacity": "509900000.000"
   }
@@ -4516,7 +4516,7 @@
     "created_at": "2020-05-09T14:25:31.783Z",
     "updated_at": "2020-05-09T14:25:31.785Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VIF",
     "market_capacity": "482718000.000"
   }
@@ -4558,7 +4558,7 @@
     "created_at": "2020-05-09T14:25:31.796Z",
     "updated_at": "2020-05-09T14:25:31.798Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SLF",
     "market_capacity": "459849000.000"
   }
@@ -4600,7 +4600,7 @@
     "created_at": "2020-05-09T14:25:31.810Z",
     "updated_at": "2020-05-09T14:25:31.812Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:OPH",
     "market_capacity": "456999000.000"
   }
@@ -4852,7 +4852,7 @@
     "created_at": "2020-05-09T14:25:31.888Z",
     "updated_at": "2020-05-09T14:25:31.890Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:WGB",
     "market_capacity": "407520000.000"
   }
@@ -4936,7 +4936,7 @@
     "created_at": "2020-05-09T14:25:32.227Z",
     "updated_at": "2020-05-09T14:25:32.229Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:PCI",
     "market_capacity": "384321000.000"
   }
@@ -5202,7 +5202,7 @@
     "created_at": "2020-05-09T14:25:32.331Z",
     "updated_at": "2020-05-09T14:25:32.332Z",
     "removed": false,
-    "sector": null,
+    "sector": 182,
     "code": "ASX:GCI",
     "market_capacity": "350415000.000"
   }
@@ -5314,7 +5314,7 @@
     "created_at": "2020-05-09T14:25:32.373Z",
     "updated_at": "2020-05-09T14:25:32.374Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IVE",
     "market_capacity": "342788000.000"
   }
@@ -5790,7 +5790,7 @@
     "created_at": "2020-05-09T14:25:32.857Z",
     "updated_at": "2020-05-09T14:25:32.859Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:PIC",
     "market_capacity": "293917000.000"
   }
@@ -5860,7 +5860,7 @@
     "created_at": "2020-05-09T14:25:32.884Z",
     "updated_at": "2020-05-09T14:25:32.886Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IJP",
     "market_capacity": "282602000.000"
   }
@@ -5986,7 +5986,7 @@
     "created_at": "2020-05-09T14:25:32.929Z",
     "updated_at": "2020-05-09T14:25:32.931Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GDX",
     "market_capacity": "265942000.000"
   }
@@ -6210,7 +6210,7 @@
     "created_at": "2020-05-09T14:25:33.007Z",
     "updated_at": "2020-05-09T14:25:33.008Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:PE1",
     "market_capacity": "238203000.000"
   }
@@ -6532,7 +6532,7 @@
     "created_at": "2020-05-09T14:25:33.425Z",
     "updated_at": "2020-05-09T14:25:33.427Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VCF",
     "market_capacity": "205273000.000"
   }
@@ -6854,7 +6854,7 @@
     "created_at": "2020-05-09T14:25:33.528Z",
     "updated_at": "2020-05-09T14:25:33.530Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MVA",
     "market_capacity": "183407000.000"
   }
@@ -6980,7 +6980,7 @@
     "created_at": "2020-05-09T14:25:33.569Z",
     "updated_at": "2020-05-09T14:25:33.570Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:OOO",
     "market_capacity": "175503000.000"
   }
@@ -7008,7 +7008,7 @@
     "created_at": "2020-05-09T14:25:33.890Z",
     "updated_at": "2020-05-09T14:25:33.892Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VAE",
     "market_capacity": "173787000.000"
   }
@@ -7022,7 +7022,7 @@
     "created_at": "2020-05-09T14:25:33.894Z",
     "updated_at": "2020-05-09T14:25:33.895Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IXI",
     "market_capacity": "172032000.000"
   }
@@ -7134,7 +7134,7 @@
     "created_at": "2020-05-09T14:25:33.927Z",
     "updated_at": "2020-05-09T14:25:33.928Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VEQ",
     "market_capacity": "165766000.000"
   }
@@ -7316,7 +7316,7 @@
     "created_at": "2020-05-09T14:25:33.991Z",
     "updated_at": "2020-05-09T14:25:33.992Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IJR",
     "market_capacity": "156978000.000"
   }
@@ -8324,7 +8324,7 @@
     "created_at": "2020-05-09T14:25:34.784Z",
     "updated_at": "2020-05-09T14:25:34.785Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VACF",
     "market_capacity": "118151000.000"
   }
@@ -8464,7 +8464,7 @@
     "created_at": "2020-05-09T14:25:35.155Z",
     "updated_at": "2020-05-09T14:25:35.157Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IJH",
     "market_capacity": "114181000.000"
   }
@@ -8590,7 +8590,7 @@
     "created_at": "2020-05-09T14:25:35.201Z",
     "updated_at": "2020-05-09T14:25:35.202Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MVE",
     "market_capacity": "109320000.000"
   }
@@ -9010,7 +9010,7 @@
     "created_at": "2020-05-09T14:25:35.357Z",
     "updated_at": "2020-05-09T14:25:35.359Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IZZ",
     "market_capacity": "99485100.000"
   }
@@ -9346,7 +9346,7 @@
     "created_at": "2020-05-09T14:25:35.815Z",
     "updated_at": "2020-05-09T14:25:35.817Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ETPMAG",
     "market_capacity": "90551200.000"
   }
@@ -9766,7 +9766,7 @@
     "created_at": "2020-05-09T14:25:35.947Z",
     "updated_at": "2020-05-09T14:25:35.949Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:SEC",
     "market_capacity": "81426200.000"
   }
@@ -9794,7 +9794,7 @@
     "created_at": "2020-05-09T14:25:35.959Z",
     "updated_at": "2020-05-09T14:25:35.961Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MOGL",
     "market_capacity": "81025800.000"
   }
@@ -9878,7 +9878,7 @@
     "created_at": "2020-05-09T14:25:36.371Z",
     "updated_at": "2020-05-09T14:25:36.373Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HJPN",
     "market_capacity": "79495900.000"
   }
@@ -10074,7 +10074,7 @@
     "created_at": "2020-05-09T14:25:36.439Z",
     "updated_at": "2020-05-09T14:25:36.440Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IKO",
     "market_capacity": "75584100.000"
   }
@@ -10256,7 +10256,7 @@
     "created_at": "2020-05-09T14:25:36.502Z",
     "updated_at": "2020-05-09T14:25:36.503Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:TGF",
     "market_capacity": "71099600.000"
   }
@@ -11348,7 +11348,7 @@
     "created_at": "2020-05-09T14:25:37.557Z",
     "updated_at": "2020-05-09T14:25:37.558Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MVS",
     "market_capacity": "55119900.000"
   }
@@ -12034,7 +12034,7 @@
     "created_at": "2020-05-09T14:25:38.117Z",
     "updated_at": "2020-05-09T14:25:38.118Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MVR",
     "market_capacity": "48602300.000"
   }
@@ -12538,7 +12538,7 @@
     "created_at": "2020-05-09T14:25:38.302Z",
     "updated_at": "2020-05-09T14:25:38.304Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MVB",
     "market_capacity": "45099600.000"
   }
@@ -13364,7 +13364,7 @@
     "created_at": "2020-05-09T14:25:39.410Z",
     "updated_at": "2020-05-09T14:25:39.412Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GLIN",
     "market_capacity": "39646700.000"
   }
@@ -17508,7 +17508,7 @@
     "created_at": "2020-05-09T14:25:42.845Z",
     "updated_at": "2020-05-09T14:25:42.847Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:LRT",
     "market_capacity": "17507000.000"
   }
@@ -17774,7 +17774,7 @@
     "created_at": "2020-05-09T14:25:42.938Z",
     "updated_at": "2020-05-09T14:25:42.940Z",
     "removed": false,
-    "sector": null,
+    "sector": 180,
     "code": "ASX:NGE",
     "market_capacity": "16907700.000"
   }
@@ -27392,7 +27392,7 @@
     "created_at": "2020-05-09T14:25:51.128Z",
     "updated_at": "2020-05-09T14:25:51.130Z",
     "removed": false,
-    "sector": null,
+    "sector": 11,
     "code": "ASX:POW",
     "market_capacity": "1557190.000"
   }
@@ -28624,7 +28624,7 @@
     "created_at": "2026-12-01T10:29:44.674Z",
     "updated_at": "2026-12-01T10:33:23.254Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VGS",
     "market_capacity": "19046300000.000"
   }
@@ -28666,7 +28666,7 @@
     "created_at": "2026-12-01T10:29:46.971Z",
     "updated_at": "2026-12-01T10:33:23.846Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:A200",
     "market_capacity": "11584200000.000"
   }
@@ -28694,7 +28694,7 @@
     "created_at": "2026-12-01T10:29:47.191Z",
     "updated_at": "2026-12-01T10:33:23.997Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QUAL",
     "market_capacity": "9399170000.000"
   }
@@ -28708,7 +28708,7 @@
     "created_at": "2026-12-01T10:29:47.225Z",
     "updated_at": "2026-12-01T10:33:24.017Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:NDQ",
     "market_capacity": "8985940000.000"
   }
@@ -28736,7 +28736,7 @@
     "created_at": "2026-12-01T10:29:47.441Z",
     "updated_at": "2026-12-01T10:33:24.205Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VGAD",
     "market_capacity": "7648060000.000"
   }
@@ -28750,7 +28750,7 @@
     "created_at": "2026-12-01T10:29:47.470Z",
     "updated_at": "2026-12-01T10:33:24.230Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VTS",
     "market_capacity": "7442680000.000"
   }
@@ -28764,7 +28764,7 @@
     "created_at": "2026-12-01T10:29:47.499Z",
     "updated_at": "2026-12-01T10:33:24.273Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DACE",
     "market_capacity": "7183520000.000"
   }
@@ -28792,7 +28792,7 @@
     "created_at": "2026-12-01T10:29:47.638Z",
     "updated_at": "2026-12-01T10:33:24.431Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VEU",
     "market_capacity": "6532140000.000"
   }
@@ -28820,7 +28820,7 @@
     "created_at": "2026-12-01T10:29:48.194Z",
     "updated_at": "2026-12-01T10:33:24.891Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DGCE",
     "market_capacity": "5867870000.000"
   }
@@ -28834,7 +28834,7 @@
     "created_at": "2026-12-01T10:29:48.212Z",
     "updated_at": "2026-12-01T10:33:24.904Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BGBL",
     "market_capacity": "5782480000.000"
   }
@@ -28862,7 +28862,7 @@
     "created_at": "2026-12-01T10:29:48.272Z",
     "updated_at": "2026-12-01T10:33:24.944Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GOLD",
     "market_capacity": "5252600000.000"
   }
@@ -28876,7 +28876,7 @@
     "created_at": "2026-12-01T10:29:48.287Z",
     "updated_at": "2026-12-01T10:33:24.956Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AAA",
     "market_capacity": "5150390000.000"
   }
@@ -28890,7 +28890,7 @@
     "created_at": "2026-12-01T10:29:48.319Z",
     "updated_at": "2026-12-01T10:33:24.980Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VBND",
     "market_capacity": "5039920000.000"
   }
@@ -28918,7 +28918,7 @@
     "created_at": "2026-12-01T10:29:48.569Z",
     "updated_at": "2026-12-01T10:33:25.179Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DFGH",
     "market_capacity": "4204430000.000"
   }
@@ -28932,7 +28932,7 @@
     "created_at": "2026-12-01T10:29:48.585Z",
     "updated_at": "2026-12-01T10:33:25.189Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VDHG",
     "market_capacity": "4194860000.000"
   }
@@ -28946,7 +28946,7 @@
     "created_at": "2026-12-01T10:29:48.630Z",
     "updated_at": "2026-12-01T10:33:25.226Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IHVV",
     "market_capacity": "4101580000.000"
   }
@@ -28960,7 +28960,7 @@
     "created_at": "2026-12-01T10:29:48.646Z",
     "updated_at": "2026-12-01T10:33:25.237Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SUBD",
     "market_capacity": "4038390000.000"
   }
@@ -28974,7 +28974,7 @@
     "created_at": "2026-12-01T10:29:48.662Z",
     "updated_at": "2026-12-01T10:33:25.248Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VAF",
     "market_capacity": "4023850000.000"
   }
@@ -29002,7 +29002,7 @@
     "created_at": "2026-12-01T10:29:48.698Z",
     "updated_at": "2026-12-01T10:33:25.290Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ETHI",
     "market_capacity": "3948720000.000"
   }
@@ -29030,7 +29030,7 @@
     "created_at": "2026-12-01T10:29:48.817Z",
     "updated_at": "2026-12-01T10:33:25.382Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:V1AC",
     "market_capacity": "3731480000.000"
   }
@@ -29044,7 +29044,7 @@
     "created_at": "2026-12-01T10:29:50.351Z",
     "updated_at": "2026-12-01T10:33:25.882Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HYGG",
     "market_capacity": "3222710000.000"
   }
@@ -29058,7 +29058,7 @@
     "created_at": "2026-12-01T10:29:50.391Z",
     "updated_at": "2026-12-01T10:33:25.938Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VAP",
     "market_capacity": "2990940000.000"
   }
@@ -29086,7 +29086,7 @@
     "created_at": "2026-12-01T10:29:50.449Z",
     "updated_at": "2026-12-01T10:33:26.070Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HGBL",
     "market_capacity": "2936360000.000"
   }
@@ -29142,7 +29142,7 @@
     "created_at": "2026-12-01T10:29:50.598Z",
     "updated_at": "2026-12-01T10:33:26.390Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QHAL",
     "market_capacity": "2622080000.000"
   }
@@ -29184,7 +29184,7 @@
     "created_at": "2026-12-01T10:29:50.764Z",
     "updated_at": "2026-12-01T10:33:26.684Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QPON",
     "market_capacity": "2477080000.000"
   }
@@ -29198,7 +29198,7 @@
     "created_at": "2026-12-01T10:29:50.784Z",
     "updated_at": "2026-12-01T10:33:26.715Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HBRD",
     "market_capacity": "2457640000.000"
   }
@@ -29212,7 +29212,7 @@
     "created_at": "2026-12-01T10:29:50.838Z",
     "updated_at": "2026-12-01T10:33:26.748Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IFRA",
     "market_capacity": "2370330000.000"
   }
@@ -29254,7 +29254,7 @@
     "created_at": "2026-12-01T10:29:50.947Z",
     "updated_at": "2026-12-01T10:33:26.878Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AAI",
     "market_capacity": "2317260000.000"
   }
@@ -29268,7 +29268,7 @@
     "created_at": "2026-12-01T10:29:51.013Z",
     "updated_at": "2026-12-01T10:33:26.929Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RCAP",
     "market_capacity": "2241970000.000"
   }
@@ -29296,7 +29296,7 @@
     "created_at": "2026-12-01T10:29:51.466Z",
     "updated_at": "2026-12-01T10:33:27.342Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VGE",
     "market_capacity": "2133480000.000"
   }
@@ -29310,7 +29310,7 @@
     "created_at": "2026-12-01T10:29:51.537Z",
     "updated_at": "2026-12-01T10:33:27.395Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PGA1",
     "market_capacity": "2047880000.000"
   }
@@ -29338,7 +29338,7 @@
     "created_at": "2026-12-01T10:29:51.623Z",
     "updated_at": "2026-12-01T10:33:27.456Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IWLD",
     "market_capacity": "1949590000.000"
   }
@@ -29394,7 +29394,7 @@
     "created_at": "2026-12-01T10:29:51.695Z",
     "updated_at": "2026-12-01T10:33:27.540Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CRED",
     "market_capacity": "1897420000.000"
   }
@@ -29422,7 +29422,7 @@
     "created_at": "2026-12-01T10:29:51.797Z",
     "updated_at": "2026-12-01T10:33:27.661Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HACK",
     "market_capacity": "1751720000.000"
   }
@@ -29450,7 +29450,7 @@
     "created_at": "2026-12-01T10:29:51.840Z",
     "updated_at": "2026-12-01T10:33:27.713Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DHHF",
     "market_capacity": "1729280000.000"
   }
@@ -29478,7 +29478,7 @@
     "created_at": "2026-12-01T10:29:51.910Z",
     "updated_at": "2026-12-01T10:33:27.781Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ILB",
     "market_capacity": "1684230000.000"
   }
@@ -29492,7 +29492,7 @@
     "created_at": "2026-12-01T10:29:51.925Z",
     "updated_at": "2026-12-01T10:33:27.790Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AQLT",
     "market_capacity": "1653650000.000"
   }
@@ -29506,7 +29506,7 @@
     "created_at": "2026-12-01T10:29:51.941Z",
     "updated_at": "2026-12-01T10:33:27.800Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VDGR",
     "market_capacity": "1636290000.000"
   }
@@ -29520,7 +29520,7 @@
     "created_at": "2026-12-01T10:29:51.983Z",
     "updated_at": "2026-12-01T10:33:27.836Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:OZBD",
     "market_capacity": "1620990000.000"
   }
@@ -29534,7 +29534,7 @@
     "created_at": "2026-12-01T10:29:52.011Z",
     "updated_at": "2026-12-01T10:33:27.856Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QSML",
     "market_capacity": "1613680000.000"
   }
@@ -29548,7 +29548,7 @@
     "created_at": "2026-12-01T10:29:52.027Z",
     "updated_at": "2026-12-01T10:33:27.869Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MBAI",
     "market_capacity": "1612670000.000"
   }
@@ -29562,7 +29562,7 @@
     "created_at": "2026-12-01T10:29:52.042Z",
     "updated_at": "2026-12-01T10:33:27.880Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QUS",
     "market_capacity": "1611270000.000"
   }
@@ -29576,7 +29576,7 @@
     "created_at": "2026-12-01T10:29:52.057Z",
     "updated_at": "2026-12-01T10:33:27.892Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FANG",
     "market_capacity": "1611130000.000"
   }
@@ -29590,7 +29590,7 @@
     "created_at": "2026-12-01T10:29:52.087Z",
     "updated_at": "2026-12-01T10:33:27.943Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VESG",
     "market_capacity": "1596220000.000"
   }
@@ -29618,7 +29618,7 @@
     "created_at": "2026-12-01T10:29:53.576Z",
     "updated_at": "2026-12-01T10:33:28.919Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VVLU",
     "market_capacity": "1581870000.000"
   }
@@ -29660,7 +29660,7 @@
     "created_at": "2026-12-01T10:29:53.657Z",
     "updated_at": "2026-12-01T10:33:29.095Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CIIH",
     "market_capacity": "1505560000.000"
   }
@@ -29688,7 +29688,7 @@
     "created_at": "2026-12-01T10:29:53.708Z",
     "updated_at": "2026-12-01T10:33:29.131Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VGB",
     "market_capacity": "1499670000.000"
   }
@@ -29702,7 +29702,7 @@
     "created_at": "2026-12-01T10:29:53.760Z",
     "updated_at": "2026-12-01T10:33:29.169Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QOZ",
     "market_capacity": "1494850000.000"
   }
@@ -29730,7 +29730,7 @@
     "created_at": "2026-12-01T10:29:53.856Z",
     "updated_at": "2026-12-01T10:33:29.243Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FLOT",
     "market_capacity": "1433110000.000"
   }
@@ -29786,7 +29786,7 @@
     "created_at": "2026-12-01T10:29:54.035Z",
     "updated_at": "2026-12-01T10:33:29.418Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQAE",
     "market_capacity": "1335640000.000"
   }
@@ -29814,7 +29814,7 @@
     "created_at": "2026-12-01T10:29:54.082Z",
     "updated_at": "2026-12-01T10:33:29.458Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DGVA",
     "market_capacity": "1317610000.000"
   }
@@ -29856,7 +29856,7 @@
     "created_at": "2026-12-01T10:29:54.172Z",
     "updated_at": "2026-12-01T10:33:29.531Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BILL",
     "market_capacity": "1247360000.000"
   }
@@ -29884,7 +29884,7 @@
     "created_at": "2026-12-01T10:29:54.276Z",
     "updated_at": "2026-12-01T10:33:29.664Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VSO",
     "market_capacity": "1180980000.000"
   }
@@ -29898,7 +29898,7 @@
     "created_at": "2026-12-01T10:29:54.305Z",
     "updated_at": "2026-12-01T10:33:29.832Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQSD",
     "market_capacity": "1177230000.000"
   }
@@ -29912,7 +29912,7 @@
     "created_at": "2026-12-01T10:29:54.320Z",
     "updated_at": "2026-12-01T10:33:29.869Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AGVT",
     "market_capacity": "1174740000.000"
   }
@@ -29940,7 +29940,7 @@
     "created_at": "2026-12-01T10:29:54.782Z",
     "updated_at": "2026-12-01T10:33:30.473Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ASIA",
     "market_capacity": "1169220000.000"
   }
@@ -29996,7 +29996,7 @@
     "created_at": "2026-12-01T10:29:54.984Z",
     "updated_at": "2026-12-01T10:33:30.828Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CHI",
     "market_capacity": "1106870000.000"
   }
@@ -30024,7 +30024,7 @@
     "created_at": "2026-12-01T10:29:55.045Z",
     "updated_at": "2026-12-01T10:33:30.913Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FAIR",
     "market_capacity": "1090070000.000"
   }
@@ -30038,7 +30038,7 @@
     "created_at": "2026-12-01T10:29:55.074Z",
     "updated_at": "2026-12-01T10:33:30.959Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QLTY",
     "market_capacity": "1085870000.000"
   }
@@ -30066,7 +30066,7 @@
     "created_at": "2026-12-01T10:29:55.146Z",
     "updated_at": "2026-12-01T10:33:31.035Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CIVH",
     "market_capacity": "1066200000.000"
   }
@@ -30080,7 +30080,7 @@
     "created_at": "2026-12-01T10:29:55.161Z",
     "updated_at": "2026-12-01T10:33:31.048Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IHWL",
     "market_capacity": "1057880000.000"
   }
@@ -30094,7 +30094,7 @@
     "created_at": "2026-12-01T10:29:55.191Z",
     "updated_at": "2026-12-01T10:33:31.073Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VISM",
     "market_capacity": "1050130000.000"
   }
@@ -30136,7 +30136,7 @@
     "created_at": "2026-12-01T10:29:55.271Z",
     "updated_at": "2026-12-01T10:33:31.142Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QAU",
     "market_capacity": "1023050000.000"
   }
@@ -30164,7 +30164,7 @@
     "created_at": "2026-12-01T10:29:55.344Z",
     "updated_at": "2026-12-01T10:33:31.229Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:NNUK",
     "market_capacity": "983819000.000"
   }
@@ -30178,7 +30178,7 @@
     "created_at": "2026-12-01T10:29:55.390Z",
     "updated_at": "2026-12-01T10:33:31.272Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VDBA",
     "market_capacity": "956750000.000"
   }
@@ -30192,7 +30192,7 @@
     "created_at": "2026-12-01T10:29:55.419Z",
     "updated_at": "2026-12-01T10:33:31.296Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MOAT",
     "market_capacity": "952289000.000"
   }
@@ -30262,7 +30262,7 @@
     "created_at": "2026-12-01T10:29:56.966Z",
     "updated_at": "2026-12-01T10:33:32.705Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BNDS",
     "market_capacity": "886030000.000"
   }
@@ -30276,7 +30276,7 @@
     "created_at": "2026-12-01T10:29:57.010Z",
     "updated_at": "2026-12-01T10:33:32.741Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MBIH",
     "market_capacity": "876518000.000"
   }
@@ -30304,7 +30304,7 @@
     "created_at": "2026-12-01T10:29:57.057Z",
     "updated_at": "2026-12-01T10:33:32.776Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SEMI",
     "market_capacity": "872001000.000"
   }
@@ -30318,7 +30318,7 @@
     "created_at": "2026-12-01T10:29:57.086Z",
     "updated_at": "2026-12-01T10:33:32.802Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WXOZ",
     "market_capacity": "865035000.000"
   }
@@ -30346,7 +30346,7 @@
     "created_at": "2026-12-01T10:29:57.117Z",
     "updated_at": "2026-12-01T10:33:32.894Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IHOO",
     "market_capacity": "858215000.000"
   }
@@ -30388,7 +30388,7 @@
     "created_at": "2026-12-01T10:29:57.191Z",
     "updated_at": "2026-12-01T10:33:33.072Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HNDQ",
     "market_capacity": "844414000.000"
   }
@@ -30416,7 +30416,7 @@
     "created_at": "2026-12-01T10:29:57.221Z",
     "updated_at": "2026-12-01T10:33:33.124Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LPGD",
     "market_capacity": "836780000.000"
   }
@@ -30430,7 +30430,7 @@
     "created_at": "2026-12-01T10:29:57.237Z",
     "updated_at": "2026-12-01T10:33:33.154Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:REIT",
     "market_capacity": "834886000.000"
   }
@@ -30472,7 +30472,7 @@
     "created_at": "2026-12-01T10:29:57.333Z",
     "updated_at": "2026-12-01T10:33:33.259Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EMKT",
     "market_capacity": "817882000.000"
   }
@@ -30486,7 +30486,7 @@
     "created_at": "2026-12-01T10:29:57.387Z",
     "updated_at": "2026-12-01T10:33:33.346Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SYI",
     "market_capacity": "807334000.000"
   }
@@ -30500,7 +30500,7 @@
     "created_at": "2026-12-01T10:29:57.403Z",
     "updated_at": "2026-12-01T10:33:33.358Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ILC",
     "market_capacity": "807111000.000"
   }
@@ -30514,7 +30514,7 @@
     "created_at": "2026-12-01T10:29:57.418Z",
     "updated_at": "2026-12-01T10:33:33.368Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WBND",
     "market_capacity": "806312000.000"
   }
@@ -30528,7 +30528,7 @@
     "created_at": "2026-12-01T10:29:57.431Z",
     "updated_at": "2026-12-01T10:33:33.378Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AASF",
     "market_capacity": "805624000.000"
   }
@@ -30542,7 +30542,7 @@
     "created_at": "2026-12-01T10:29:57.460Z",
     "updated_at": "2026-12-01T10:33:33.400Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DSEM",
     "market_capacity": "789580000.000"
   }
@@ -30626,7 +30626,7 @@
     "created_at": "2026-12-01T10:29:58.109Z",
     "updated_at": "2026-12-01T10:33:34.390Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CUIV",
     "market_capacity": "761965000.000"
   }
@@ -30654,7 +30654,7 @@
     "created_at": "2026-12-01T10:29:58.149Z",
     "updated_at": "2026-12-01T10:33:34.493Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GLPR",
     "market_capacity": "754860000.000"
   }
@@ -30668,7 +30668,7 @@
     "created_at": "2026-12-01T10:29:58.162Z",
     "updated_at": "2026-12-01T10:33:34.525Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ISEC",
     "market_capacity": "754803000.000"
   }
@@ -30682,7 +30682,7 @@
     "created_at": "2026-12-01T10:29:58.175Z",
     "updated_at": "2026-12-01T10:33:34.537Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GXLD",
     "market_capacity": "746814000.000"
   }
@@ -30724,7 +30724,7 @@
     "created_at": "2026-12-01T10:29:58.216Z",
     "updated_at": "2026-12-01T10:33:34.620Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VBLD",
     "market_capacity": "744190000.000"
   }
@@ -30752,7 +30752,7 @@
     "created_at": "2026-12-01T10:29:58.284Z",
     "updated_at": "2026-12-01T10:33:34.822Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HETH",
     "market_capacity": "722062000.000"
   }
@@ -30766,7 +30766,7 @@
     "created_at": "2026-12-01T10:29:58.298Z",
     "updated_at": "2026-12-01T10:33:34.838Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MMKT",
     "market_capacity": "719253000.000"
   }
@@ -30780,7 +30780,7 @@
     "created_at": "2026-12-01T10:29:58.354Z",
     "updated_at": "2026-12-01T10:33:35.022Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:YMAX",
     "market_capacity": "705068000.000"
   }
@@ -30794,7 +30794,7 @@
     "created_at": "2026-12-01T10:29:58.383Z",
     "updated_at": "2026-12-01T10:33:35.187Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WIRE",
     "market_capacity": "701443000.000"
   }
@@ -30808,7 +30808,7 @@
     "created_at": "2026-12-01T10:29:58.423Z",
     "updated_at": "2026-12-01T10:33:35.418Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EX20",
     "market_capacity": "695834000.000"
   }
@@ -30836,7 +30836,7 @@
     "created_at": "2026-12-01T10:29:58.476Z",
     "updated_at": "2026-12-01T10:33:36.227Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FRAR",
     "market_capacity": "678316000.000"
   }
@@ -30850,7 +30850,7 @@
     "created_at": "2026-12-01T10:29:58.489Z",
     "updated_at": "2026-12-01T10:33:36.252Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BHYB",
     "market_capacity": "678006000.000"
   }
@@ -30864,7 +30864,7 @@
     "created_at": "2026-12-01T10:29:58.503Z",
     "updated_at": "2026-12-01T10:33:36.320Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IESG",
     "market_capacity": "676483000.000"
   }
@@ -30878,7 +30878,7 @@
     "created_at": "2026-12-01T10:29:58.517Z",
     "updated_at": "2026-12-01T10:33:36.380Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VETH",
     "market_capacity": "672621000.000"
   }
@@ -30892,7 +30892,7 @@
     "created_at": "2026-12-01T10:29:58.543Z",
     "updated_at": "2026-12-01T10:33:36.459Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VLUE",
     "market_capacity": "669410000.000"
   }
@@ -30934,7 +30934,7 @@
     "created_at": "2026-12-01T10:29:58.689Z",
     "updated_at": "2026-12-01T10:33:36.775Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DIVI",
     "market_capacity": "633422000.000"
   }
@@ -30962,7 +30962,7 @@
     "created_at": "2026-12-01T10:30:00.453Z",
     "updated_at": "2026-12-01T10:33:37.428Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GLOB",
     "market_capacity": "622422000.000"
   }
@@ -30976,7 +30976,7 @@
     "created_at": "2026-12-01T10:30:00.495Z",
     "updated_at": "2026-12-01T10:33:37.621Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ATEC",
     "market_capacity": "609218000.000"
   }
@@ -31046,7 +31046,7 @@
     "created_at": "2026-12-01T10:30:00.647Z",
     "updated_at": "2026-12-01T10:33:38.347Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GEAR",
     "market_capacity": "583602000.000"
   }
@@ -31060,7 +31060,7 @@
     "created_at": "2026-12-01T10:30:00.662Z",
     "updated_at": "2026-12-01T10:33:38.457Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FSML",
     "market_capacity": "578892000.000"
   }
@@ -31074,7 +31074,7 @@
     "created_at": "2026-12-01T10:30:00.679Z",
     "updated_at": "2026-12-01T10:33:38.513Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FEIF",
     "market_capacity": "577667000.000"
   }
@@ -31102,7 +31102,7 @@
     "created_at": "2026-12-01T10:30:00.721Z",
     "updated_at": "2026-12-01T10:33:38.609Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QGFH",
     "market_capacity": "571417000.000"
   }
@@ -31144,7 +31144,7 @@
     "created_at": "2026-12-01T10:30:00.853Z",
     "updated_at": "2026-12-01T10:33:38.798Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DJRE",
     "market_capacity": "552100000.000"
   }
@@ -31200,7 +31200,7 @@
     "created_at": "2026-12-01T10:30:00.949Z",
     "updated_at": "2026-12-01T10:33:38.899Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VDAL",
     "market_capacity": "542674000.000"
   }
@@ -31214,7 +31214,7 @@
     "created_at": "2026-12-01T10:30:01.006Z",
     "updated_at": "2026-12-01T10:33:38.968Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ICOR",
     "market_capacity": "532623000.000"
   }
@@ -31228,7 +31228,7 @@
     "created_at": "2026-12-01T10:30:01.022Z",
     "updated_at": "2026-12-01T10:33:38.981Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:XGOV",
     "market_capacity": "530698000.000"
   }
@@ -31242,7 +31242,7 @@
     "created_at": "2026-12-01T10:30:01.049Z",
     "updated_at": "2026-12-01T10:33:39.008Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IACT",
     "market_capacity": "528250000.000"
   }
@@ -31284,7 +31284,7 @@
     "created_at": "2026-12-01T10:30:01.502Z",
     "updated_at": "2026-12-01T10:33:39.421Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:L1IF",
     "market_capacity": "511659000.000"
   }
@@ -31298,7 +31298,7 @@
     "created_at": "2026-12-01T10:30:01.538Z",
     "updated_at": "2026-12-01T10:33:39.490Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QGRU",
     "market_capacity": "508855000.000"
   }
@@ -31312,7 +31312,7 @@
     "created_at": "2026-12-01T10:30:01.555Z",
     "updated_at": "2026-12-01T10:33:39.504Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:E200",
     "market_capacity": "506078000.000"
   }
@@ -31326,7 +31326,7 @@
     "created_at": "2026-12-01T10:30:01.670Z",
     "updated_at": "2026-12-01T10:33:39.793Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ACDC",
     "market_capacity": "489363000.000"
   }
@@ -31340,7 +31340,7 @@
     "created_at": "2026-12-01T10:30:01.686Z",
     "updated_at": "2026-12-01T10:33:39.847Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ESTX",
     "market_capacity": "489153000.000"
   }
@@ -31354,7 +31354,7 @@
     "created_at": "2026-12-01T10:30:01.701Z",
     "updated_at": "2026-12-01T10:33:39.887Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QMIX",
     "market_capacity": "488373000.000"
   }
@@ -31368,7 +31368,7 @@
     "created_at": "2026-12-01T10:30:01.761Z",
     "updated_at": "2026-12-01T10:33:39.949Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AESG",
     "market_capacity": "477123000.000"
   }
@@ -31424,7 +31424,7 @@
     "created_at": "2026-12-01T10:30:01.849Z",
     "updated_at": "2026-12-01T10:33:40.055Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PGI2",
     "market_capacity": "468101000.000"
   }
@@ -31438,7 +31438,7 @@
     "created_at": "2026-12-01T10:30:01.879Z",
     "updated_at": "2026-12-01T10:33:40.081Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:USTB",
     "market_capacity": "465511000.000"
   }
@@ -31480,7 +31480,7 @@
     "created_at": "2026-12-01T10:30:01.989Z",
     "updated_at": "2026-12-01T10:33:40.202Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:F100",
     "market_capacity": "449091000.000"
   }
@@ -31494,7 +31494,7 @@
     "created_at": "2026-12-01T10:30:02.002Z",
     "updated_at": "2026-12-01T10:33:40.215Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WDIV",
     "market_capacity": "447681000.000"
   }
@@ -31508,7 +31508,7 @@
     "created_at": "2026-12-01T10:30:02.014Z",
     "updated_at": "2026-12-01T10:33:40.231Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RARI",
     "market_capacity": "445437000.000"
   }
@@ -31550,7 +31550,7 @@
     "created_at": "2026-12-01T10:30:02.120Z",
     "updated_at": "2026-12-01T10:33:40.381Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GHHF",
     "market_capacity": "428269000.000"
   }
@@ -31564,7 +31564,7 @@
     "created_at": "2026-12-01T10:30:02.146Z",
     "updated_at": "2026-12-01T10:33:40.408Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QRE",
     "market_capacity": "425390000.000"
   }
@@ -31578,7 +31578,7 @@
     "created_at": "2026-12-01T10:30:02.187Z",
     "updated_at": "2026-12-01T10:33:40.450Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GLDN",
     "market_capacity": "417614000.000"
   }
@@ -31592,7 +31592,7 @@
     "created_at": "2026-12-01T10:30:04.335Z",
     "updated_at": "2026-12-01T10:33:40.758Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SPY",
     "market_capacity": "417155000.000"
   }
@@ -31606,7 +31606,7 @@
     "created_at": "2026-12-01T10:30:04.349Z",
     "updated_at": "2026-12-01T10:33:40.813Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ASUS",
     "market_capacity": "414775000.000"
   }
@@ -31648,7 +31648,7 @@
     "created_at": "2026-12-01T10:30:04.404Z",
     "updated_at": "2026-12-01T10:33:41.138Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:R3AL",
     "market_capacity": "412427000.000"
   }
@@ -31662,7 +31662,7 @@
     "created_at": "2026-12-01T10:30:04.433Z",
     "updated_at": "2026-12-01T10:33:41.278Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MSTR",
     "market_capacity": "408031000.000"
   }
@@ -31676,7 +31676,7 @@
     "created_at": "2026-12-01T10:30:04.717Z",
     "updated_at": "2026-12-01T10:33:41.339Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PLUS",
     "market_capacity": "407658000.000"
   }
@@ -31690,7 +31690,7 @@
     "created_at": "2026-12-01T10:30:04.733Z",
     "updated_at": "2026-12-01T10:33:41.378Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IHD",
     "market_capacity": "407412000.000"
   }
@@ -31704,7 +31704,7 @@
     "created_at": "2026-12-01T10:30:04.763Z",
     "updated_at": "2026-12-01T10:33:41.463Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GGUS",
     "market_capacity": "398544000.000"
   }
@@ -31718,7 +31718,7 @@
     "created_at": "2026-12-01T10:30:04.778Z",
     "updated_at": "2026-12-01T10:33:41.502Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WXHG",
     "market_capacity": "398167000.000"
   }
@@ -31732,7 +31732,7 @@
     "created_at": "2026-12-01T10:30:04.793Z",
     "updated_at": "2026-12-01T10:33:41.532Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AGX1",
     "market_capacity": "396890000.000"
   }
@@ -31746,7 +31746,7 @@
     "created_at": "2026-12-01T10:30:04.879Z",
     "updated_at": "2026-12-01T10:33:41.729Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FGSE",
     "market_capacity": "385267000.000"
   }
@@ -31760,7 +31760,7 @@
     "created_at": "2026-12-01T10:30:04.894Z",
     "updated_at": "2026-12-01T10:33:41.768Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WCMQ",
     "market_capacity": "384478000.000"
   }
@@ -31788,7 +31788,7 @@
     "created_at": "2026-12-01T10:30:05.010Z",
     "updated_at": "2026-12-01T10:33:41.976Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RCB",
     "market_capacity": "372335000.000"
   }
@@ -31802,7 +31802,7 @@
     "created_at": "2026-12-01T10:30:05.026Z",
     "updated_at": "2026-12-01T10:33:42.054Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EMXC",
     "market_capacity": "372234000.000"
   }
@@ -31816,7 +31816,7 @@
     "created_at": "2026-12-01T10:30:05.053Z",
     "updated_at": "2026-12-01T10:33:42.111Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WHI",
     "market_capacity": "368556000.000"
   }
@@ -31844,7 +31844,7 @@
     "created_at": "2026-12-01T10:30:05.083Z",
     "updated_at": "2026-12-01T10:33:42.194Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IGB",
     "market_capacity": "363143000.000"
   }
@@ -31858,7 +31858,7 @@
     "created_at": "2026-12-01T10:30:05.097Z",
     "updated_at": "2026-12-01T10:33:42.240Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ALTB",
     "market_capacity": "362248000.000"
   }
@@ -31872,7 +31872,7 @@
     "created_at": "2026-12-01T10:30:05.112Z",
     "updated_at": "2026-12-01T10:33:42.251Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HCRD",
     "market_capacity": "362170000.000"
   }
@@ -31886,7 +31886,7 @@
     "created_at": "2026-12-01T10:30:05.127Z",
     "updated_at": "2026-12-01T10:33:42.262Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RDV",
     "market_capacity": "360117000.000"
   }
@@ -31900,7 +31900,7 @@
     "created_at": "2026-12-01T10:30:05.141Z",
     "updated_at": "2026-12-01T10:33:42.272Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MAET",
     "market_capacity": "357516000.000"
   }
@@ -31914,7 +31914,7 @@
     "created_at": "2026-12-01T10:30:05.155Z",
     "updated_at": "2026-12-01T10:33:42.348Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SMLL",
     "market_capacity": "356361000.000"
   }
@@ -31956,7 +31956,7 @@
     "created_at": "2026-12-01T10:30:05.196Z",
     "updated_at": "2026-12-01T10:33:42.412Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:TECH",
     "market_capacity": "347975000.000"
   }
@@ -31970,7 +31970,7 @@
     "created_at": "2026-12-01T10:30:05.224Z",
     "updated_at": "2026-12-01T10:33:42.466Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DIFF",
     "market_capacity": "347626000.000"
   }
@@ -31984,7 +31984,7 @@
     "created_at": "2026-12-01T10:30:05.277Z",
     "updated_at": "2026-12-01T10:33:42.708Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IHCB",
     "market_capacity": "343905000.000"
   }
@@ -32026,7 +32026,7 @@
     "created_at": "2026-12-01T10:30:05.827Z",
     "updated_at": "2026-12-01T10:33:43.488Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DN1",
     "market_capacity": "333511000.000"
   }
@@ -32054,7 +32054,7 @@
     "created_at": "2026-12-01T10:30:05.869Z",
     "updated_at": "2026-12-01T10:33:43.584Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:UMAX",
     "market_capacity": "331361000.000"
   }
@@ -32110,7 +32110,7 @@
     "created_at": "2026-12-01T10:30:05.996Z",
     "updated_at": "2026-12-01T10:33:44.023Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VLC",
     "market_capacity": "316113000.000"
   }
@@ -32138,7 +32138,7 @@
     "created_at": "2026-12-01T10:30:06.025Z",
     "updated_at": "2026-12-01T10:33:44.144Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:OPPT",
     "market_capacity": "314889000.000"
   }
@@ -32180,7 +32180,7 @@
     "created_at": "2026-12-01T10:30:06.157Z",
     "updated_at": "2026-12-01T10:33:44.767Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GHIF",
     "market_capacity": "302979000.000"
   }
@@ -32194,7 +32194,7 @@
     "created_at": "2026-12-01T10:30:06.170Z",
     "updated_at": "2026-12-01T10:33:44.781Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RGB",
     "market_capacity": "301152000.000"
   }
@@ -32208,7 +32208,7 @@
     "created_at": "2026-12-01T10:30:06.196Z",
     "updated_at": "2026-12-01T10:33:44.858Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VDCO",
     "market_capacity": "297646000.000"
   }
@@ -32222,7 +32222,7 @@
     "created_at": "2026-12-01T10:30:06.224Z",
     "updated_at": "2026-12-01T10:33:44.968Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EBND",
     "market_capacity": "295912000.000"
   }
@@ -32250,7 +32250,7 @@
     "created_at": "2026-12-01T10:30:06.275Z",
     "updated_at": "2026-12-01T10:33:45.264Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GCQF",
     "market_capacity": "286996000.000"
   }
@@ -32292,7 +32292,7 @@
     "created_at": "2026-12-01T10:30:06.316Z",
     "updated_at": "2026-12-01T10:33:45.549Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ROBO",
     "market_capacity": "283665000.000"
   }
@@ -32306,7 +32306,7 @@
     "created_at": "2026-12-01T10:30:06.366Z",
     "updated_at": "2026-12-01T10:33:45.781Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HVST",
     "market_capacity": "279528000.000"
   }
@@ -32320,7 +32320,7 @@
     "created_at": "2026-12-01T10:30:06.419Z",
     "updated_at": "2026-12-01T10:33:45.999Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:URNM",
     "market_capacity": "277908000.000"
   }
@@ -32348,7 +32348,7 @@
     "created_at": "2026-12-01T10:30:06.445Z",
     "updated_at": "2026-12-01T10:33:46.120Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MC2",
     "market_capacity": "274469000.000"
   }
@@ -32362,7 +32362,7 @@
     "created_at": "2026-12-01T10:30:06.459Z",
     "updated_at": "2026-12-01T10:33:46.176Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:OZR",
     "market_capacity": "273615000.000"
   }
@@ -32404,7 +32404,7 @@
     "created_at": "2026-12-01T10:30:08.201Z",
     "updated_at": "2026-12-01T10:33:46.536Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:XALG",
     "market_capacity": "272514000.000"
   }
@@ -32418,7 +32418,7 @@
     "created_at": "2026-12-01T10:30:08.213Z",
     "updated_at": "2026-12-01T10:33:46.548Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IYLD",
     "market_capacity": "272088000.000"
   }
@@ -32432,7 +32432,7 @@
     "created_at": "2026-12-01T10:30:08.237Z",
     "updated_at": "2026-12-01T10:33:46.569Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GRNV",
     "market_capacity": "269318000.000"
   }
@@ -32460,7 +32460,7 @@
     "created_at": "2026-12-01T10:30:08.262Z",
     "updated_at": "2026-12-01T10:33:46.625Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FUEL",
     "market_capacity": "267216000.000"
   }
@@ -32474,7 +32474,7 @@
     "created_at": "2026-12-01T10:30:08.275Z",
     "updated_at": "2026-12-01T10:33:46.635Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RBTZ",
     "market_capacity": "267194000.000"
   }
@@ -32516,7 +32516,7 @@
     "created_at": "2026-12-01T10:30:08.380Z",
     "updated_at": "2026-12-01T10:33:46.725Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PAXX",
     "market_capacity": "263110000.000"
   }
@@ -32530,7 +32530,7 @@
     "created_at": "2026-12-01T10:30:08.406Z",
     "updated_at": "2026-12-01T10:33:46.747Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GXAI",
     "market_capacity": "261992000.000"
   }
@@ -32544,7 +32544,7 @@
     "created_at": "2026-12-01T10:30:08.430Z",
     "updated_at": "2026-12-01T10:33:46.833Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QHSM",
     "market_capacity": "259791000.000"
   }
@@ -32558,7 +32558,7 @@
     "created_at": "2026-12-01T10:30:08.444Z",
     "updated_at": "2026-12-01T10:33:46.844Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ESGI",
     "market_capacity": "258805000.000"
   }
@@ -32572,7 +32572,7 @@
     "created_at": "2026-12-01T10:30:08.459Z",
     "updated_at": "2026-12-01T10:33:46.854Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:NUGG",
     "market_capacity": "256780000.000"
   }
@@ -32600,7 +32600,7 @@
     "created_at": "2026-12-01T10:30:08.531Z",
     "updated_at": "2026-12-01T10:33:46.996Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IHHY",
     "market_capacity": "251993000.000"
   }
@@ -32614,7 +32614,7 @@
     "created_at": "2026-12-01T10:30:08.586Z",
     "updated_at": "2026-12-01T10:33:47.071Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SFIF",
     "market_capacity": "249548000.000"
   }
@@ -32642,7 +32642,7 @@
     "created_at": "2026-12-01T10:30:08.613Z",
     "updated_at": "2026-12-01T10:33:47.095Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VBTC",
     "market_capacity": "248544000.000"
   }
@@ -32656,7 +32656,7 @@
     "created_at": "2026-12-01T10:30:08.627Z",
     "updated_at": "2026-12-01T10:33:47.105Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQEG",
     "market_capacity": "248443000.000"
   }
@@ -32698,7 +32698,7 @@
     "created_at": "2026-12-01T10:30:08.734Z",
     "updated_at": "2026-12-01T10:33:47.234Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LHGG",
     "market_capacity": "241653000.000"
   }
@@ -32712,7 +32712,7 @@
     "created_at": "2026-12-01T10:30:08.761Z",
     "updated_at": "2026-12-01T10:33:47.254Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AIX",
     "market_capacity": "240261000.000"
   }
@@ -32726,7 +32726,7 @@
     "created_at": "2026-12-01T10:30:08.789Z",
     "updated_at": "2026-12-01T10:33:47.298Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DFND",
     "market_capacity": "239151000.000"
   }
@@ -32740,7 +32740,7 @@
     "created_at": "2026-12-01T10:30:08.804Z",
     "updated_at": "2026-12-01T10:33:47.310Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:NNWH",
     "market_capacity": "239130000.000"
   }
@@ -32782,7 +32782,7 @@
     "created_at": "2026-12-01T10:30:09.393Z",
     "updated_at": "2026-12-01T10:33:48.417Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MCCL",
     "market_capacity": "230225000.000"
   }
@@ -32796,7 +32796,7 @@
     "created_at": "2026-12-01T10:30:09.422Z",
     "updated_at": "2026-12-01T10:33:48.444Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ARMR",
     "market_capacity": "228671000.000"
   }
@@ -32824,7 +32824,7 @@
     "created_at": "2026-12-01T10:30:09.467Z",
     "updated_at": "2026-12-01T10:33:48.532Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MNRS",
     "market_capacity": "227742000.000"
   }
@@ -32866,7 +32866,7 @@
     "created_at": "2026-12-01T10:30:09.567Z",
     "updated_at": "2026-12-01T10:33:48.759Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GSUS",
     "market_capacity": "222189000.000"
   }
@@ -32908,7 +32908,7 @@
     "created_at": "2026-12-01T10:30:09.640Z",
     "updated_at": "2026-12-01T10:33:48.910Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MIDS",
     "market_capacity": "215997000.000"
   }
@@ -32950,7 +32950,7 @@
     "created_at": "2026-12-01T10:30:09.700Z",
     "updated_at": "2026-12-01T10:33:49.047Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MRE",
     "market_capacity": "214254000.000"
   }
@@ -32978,7 +32978,7 @@
     "created_at": "2026-12-01T10:30:09.727Z",
     "updated_at": "2026-12-01T10:33:49.096Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GHLD",
     "market_capacity": "211306000.000"
   }
@@ -33006,7 +33006,7 @@
     "created_at": "2026-12-01T10:30:09.775Z",
     "updated_at": "2026-12-01T10:33:49.165Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GBND",
     "market_capacity": "210026000.000"
   }
@@ -33020,7 +33020,7 @@
     "created_at": "2026-12-01T10:30:09.833Z",
     "updated_at": "2026-12-01T10:33:49.311Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LEND",
     "market_capacity": "207498000.000"
   }
@@ -33034,7 +33034,7 @@
     "created_at": "2026-12-01T10:30:09.851Z",
     "updated_at": "2026-12-01T10:33:49.351Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BEMG",
     "market_capacity": "207112000.000"
   }
@@ -33062,7 +33062,7 @@
     "created_at": "2026-12-01T10:30:09.907Z",
     "updated_at": "2026-12-01T10:33:49.428Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:NDIA",
     "market_capacity": "204911000.000"
   }
@@ -33090,7 +33090,7 @@
     "created_at": "2026-12-01T10:30:09.960Z",
     "updated_at": "2026-12-01T10:33:49.540Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:V500",
     "market_capacity": "202752000.000"
   }
@@ -33132,7 +33132,7 @@
     "created_at": "2026-12-01T10:30:11.905Z",
     "updated_at": "2026-12-01T10:33:50.182Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GTUM",
     "market_capacity": "199193000.000"
   }
@@ -33188,7 +33188,7 @@
     "created_at": "2026-12-01T10:30:11.992Z",
     "updated_at": "2026-12-01T10:33:50.333Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SET",
     "market_capacity": "192161000.000"
   }
@@ -33202,7 +33202,7 @@
     "created_at": "2026-12-01T10:30:12.016Z",
     "updated_at": "2026-12-01T10:33:50.463Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IIND",
     "market_capacity": "190709000.000"
   }
@@ -33216,7 +33216,7 @@
     "created_at": "2026-12-01T10:30:12.040Z",
     "updated_at": "2026-12-01T10:33:50.534Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DRUG",
     "market_capacity": "189246000.000"
   }
@@ -33286,7 +33286,7 @@
     "created_at": "2026-12-01T10:30:12.164Z",
     "updated_at": "2026-12-01T10:33:51.070Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BNKS",
     "market_capacity": "181665000.000"
   }
@@ -33300,7 +33300,7 @@
     "created_at": "2026-12-01T10:30:12.199Z",
     "updated_at": "2026-12-01T10:33:51.102Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JEME",
     "market_capacity": "179739000.000"
   }
@@ -33342,7 +33342,7 @@
     "created_at": "2026-12-01T10:30:12.254Z",
     "updated_at": "2026-12-01T10:33:51.143Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EXUS",
     "market_capacity": "176969000.000"
   }
@@ -33384,7 +33384,7 @@
     "created_at": "2026-12-01T10:30:12.315Z",
     "updated_at": "2026-12-01T10:33:51.222Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AINF",
     "market_capacity": "173646000.000"
   }
@@ -33426,7 +33426,7 @@
     "created_at": "2026-12-01T10:30:12.379Z",
     "updated_at": "2026-12-01T10:33:51.272Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:KIT",
     "market_capacity": "169490000.000"
   }
@@ -33440,7 +33440,7 @@
     "created_at": "2026-12-01T10:30:12.392Z",
     "updated_at": "2026-12-01T10:33:51.318Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FSUB",
     "market_capacity": "169334000.000"
   }
@@ -33454,7 +33454,7 @@
     "created_at": "2026-12-01T10:30:12.427Z",
     "updated_at": "2026-12-01T10:33:51.353Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HVLU",
     "market_capacity": "168107000.000"
   }
@@ -33496,7 +33496,7 @@
     "created_at": "2026-12-01T10:30:13.029Z",
     "updated_at": "2026-12-01T10:33:52.387Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BCOM",
     "market_capacity": "160629000.000"
   }
@@ -33524,7 +33524,7 @@
     "created_at": "2026-12-01T10:30:13.060Z",
     "updated_at": "2026-12-01T10:33:52.407Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JEPI",
     "market_capacity": "159437000.000"
   }
@@ -33552,7 +33552,7 @@
     "created_at": "2026-12-01T10:30:13.122Z",
     "updated_at": "2026-12-01T10:33:52.453Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BBOZ",
     "market_capacity": "156654000.000"
   }
@@ -33580,7 +33580,7 @@
     "created_at": "2026-12-01T10:30:13.153Z",
     "updated_at": "2026-12-01T10:33:52.473Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FEMX",
     "market_capacity": "154939000.000"
   }
@@ -33636,7 +33636,7 @@
     "created_at": "2026-12-01T10:30:13.281Z",
     "updated_at": "2026-12-01T10:33:52.564Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WDMF",
     "market_capacity": "150722000.000"
   }
@@ -33650,7 +33650,7 @@
     "created_at": "2026-12-01T10:30:13.310Z",
     "updated_at": "2026-12-01T10:33:52.587Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PWER",
     "market_capacity": "149568000.000"
   }
@@ -33664,7 +33664,7 @@
     "created_at": "2026-12-01T10:30:13.352Z",
     "updated_at": "2026-12-01T10:33:52.666Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GOVT",
     "market_capacity": "149062000.000"
   }
@@ -33678,7 +33678,7 @@
     "created_at": "2026-12-01T10:30:13.396Z",
     "updated_at": "2026-12-01T10:33:52.749Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LNYN",
     "market_capacity": "148503000.000"
   }
@@ -33692,7 +33692,7 @@
     "created_at": "2026-12-01T10:30:13.412Z",
     "updated_at": "2026-12-01T10:33:52.760Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AUMF",
     "market_capacity": "148274000.000"
   }
@@ -33706,7 +33706,7 @@
     "created_at": "2026-12-01T10:30:13.429Z",
     "updated_at": "2026-12-01T10:33:52.770Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MCGG",
     "market_capacity": "147745000.000"
   }
@@ -33734,7 +33734,7 @@
     "created_at": "2026-12-01T10:30:13.490Z",
     "updated_at": "2026-12-01T10:33:52.993Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:XARO",
     "market_capacity": "144296000.000"
   }
@@ -33776,7 +33776,7 @@
     "created_at": "2026-12-01T10:30:13.591Z",
     "updated_at": "2026-12-01T10:33:53.136Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LPHD",
     "market_capacity": "140699000.000"
   }
@@ -33790,7 +33790,7 @@
     "created_at": "2026-12-01T10:30:13.648Z",
     "updated_at": "2026-12-01T10:33:53.184Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:B1SM",
     "market_capacity": "139412000.000"
   }
@@ -33804,7 +33804,7 @@
     "created_at": "2026-12-01T10:30:13.680Z",
     "updated_at": "2026-12-01T10:33:53.289Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LEVR",
     "market_capacity": "138997000.000"
   }
@@ -33818,7 +33818,7 @@
     "created_at": "2026-12-01T10:30:15.800Z",
     "updated_at": "2026-12-01T10:33:53.785Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BAOR",
     "market_capacity": "137731000.000"
   }
@@ -33832,7 +33832,7 @@
     "created_at": "2026-12-01T10:30:15.823Z",
     "updated_at": "2026-12-01T10:33:53.922Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DAOR",
     "market_capacity": "137377000.000"
   }
@@ -33846,7 +33846,7 @@
     "created_at": "2026-12-01T10:30:15.875Z",
     "updated_at": "2026-12-01T10:33:54.066Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HQLT",
     "market_capacity": "135769000.000"
   }
@@ -33916,7 +33916,7 @@
     "created_at": "2026-12-01T10:30:15.998Z",
     "updated_at": "2026-12-01T10:33:54.279Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AYLD",
     "market_capacity": "130934000.000"
   }
@@ -33930,7 +33930,7 @@
     "created_at": "2026-12-01T10:30:16.010Z",
     "updated_at": "2026-12-01T10:33:54.306Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FHNG",
     "market_capacity": "130836000.000"
   }
@@ -33972,7 +33972,7 @@
     "created_at": "2026-12-01T10:30:16.085Z",
     "updated_at": "2026-12-01T10:33:54.430Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HYLD",
     "market_capacity": "129190000.000"
   }
@@ -33986,7 +33986,7 @@
     "created_at": "2026-12-01T10:30:16.098Z",
     "updated_at": "2026-12-01T10:33:54.442Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GARP",
     "market_capacity": "128896000.000"
   }
@@ -34028,7 +34028,7 @@
     "created_at": "2026-12-01T10:30:16.175Z",
     "updated_at": "2026-12-01T10:33:54.527Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ROYL",
     "market_capacity": "127330000.000"
   }
@@ -34098,7 +34098,7 @@
     "created_at": "2026-12-01T10:30:16.347Z",
     "updated_at": "2026-12-01T10:33:54.675Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ISO",
     "market_capacity": "123254000.000"
   }
@@ -34112,7 +34112,7 @@
     "created_at": "2026-12-01T10:30:16.361Z",
     "updated_at": "2026-12-01T10:33:54.685Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CRYP",
     "market_capacity": "123202000.000"
   }
@@ -34126,7 +34126,7 @@
     "created_at": "2026-12-01T10:30:16.375Z",
     "updated_at": "2026-12-01T10:33:54.696Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:XX20",
     "market_capacity": "122756000.000"
   }
@@ -34140,7 +34140,7 @@
     "created_at": "2026-12-01T10:30:16.389Z",
     "updated_at": "2026-12-01T10:33:54.707Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:INCM",
     "market_capacity": "122497000.000"
   }
@@ -34154,7 +34154,7 @@
     "created_at": "2026-12-01T10:30:16.414Z",
     "updated_at": "2026-12-01T10:33:54.729Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MONY",
     "market_capacity": "120366000.000"
   }
@@ -34168,7 +34168,7 @@
     "created_at": "2026-12-01T10:30:16.906Z",
     "updated_at": "2026-12-01T10:33:55.727Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:6KA",
     "market_capacity": "119325000.000"
   }
@@ -34182,7 +34182,7 @@
     "created_at": "2026-12-01T10:30:16.930Z",
     "updated_at": "2026-12-01T10:33:55.750Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DZZF",
     "market_capacity": "118439000.000"
   }
@@ -34210,7 +34210,7 @@
     "created_at": "2026-12-01T10:30:16.993Z",
     "updated_at": "2026-12-01T10:33:55.796Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:TBIL",
     "market_capacity": "115995000.000"
   }
@@ -34224,7 +34224,7 @@
     "created_at": "2026-12-01T10:30:17.018Z",
     "updated_at": "2026-12-01T10:33:55.816Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DTEC",
     "market_capacity": "115277000.000"
   }
@@ -34252,7 +34252,7 @@
     "created_at": "2026-12-01T10:30:17.088Z",
     "updated_at": "2026-12-01T10:33:55.871Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:XMET",
     "market_capacity": "112649000.000"
   }
@@ -34266,7 +34266,7 @@
     "created_at": "2026-12-01T10:30:17.114Z",
     "updated_at": "2026-12-01T10:33:55.892Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ETPMPM",
     "market_capacity": "111951000.000"
   }
@@ -34294,7 +34294,7 @@
     "created_at": "2026-12-01T10:30:17.163Z",
     "updated_at": "2026-12-01T10:33:55.930Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ICME",
     "market_capacity": "110409000.000"
   }
@@ -34308,7 +34308,7 @@
     "created_at": "2026-12-01T10:30:17.200Z",
     "updated_at": "2026-12-01T10:33:55.962Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AVSV",
     "market_capacity": "109848000.000"
   }
@@ -34322,7 +34322,7 @@
     "created_at": "2026-12-01T10:30:17.213Z",
     "updated_at": "2026-12-01T10:33:55.972Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ATOM",
     "market_capacity": "109752000.000"
   }
@@ -34350,7 +34350,7 @@
     "created_at": "2026-12-01T10:30:17.249Z",
     "updated_at": "2026-12-01T10:33:56.001Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQDB",
     "market_capacity": "108894000.000"
   }
@@ -34364,7 +34364,7 @@
     "created_at": "2026-12-01T10:30:17.261Z",
     "updated_at": "2026-12-01T10:33:56.010Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JPEQ",
     "market_capacity": "108522000.000"
   }
@@ -34378,7 +34378,7 @@
     "created_at": "2026-12-01T10:30:17.296Z",
     "updated_at": "2026-12-01T10:33:56.042Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GSCF",
     "market_capacity": "107034000.000"
   }
@@ -34392,7 +34392,7 @@
     "created_at": "2026-12-01T10:30:17.319Z",
     "updated_at": "2026-12-01T10:33:56.065Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQIO",
     "market_capacity": "106229000.000"
   }
@@ -34406,7 +34406,7 @@
     "created_at": "2026-12-01T10:30:17.346Z",
     "updated_at": "2026-12-01T10:33:56.089Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GGBL",
     "market_capacity": "106019000.000"
   }
@@ -34476,7 +34476,7 @@
     "created_at": "2026-12-01T10:30:17.415Z",
     "updated_at": "2026-12-01T10:33:56.151Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ECRD",
     "market_capacity": "104013000.000"
   }
@@ -34504,7 +34504,7 @@
     "created_at": "2026-12-01T10:30:17.439Z",
     "updated_at": "2026-12-01T10:33:56.171Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:U100",
     "market_capacity": "103352000.000"
   }
@@ -34546,7 +34546,7 @@
     "created_at": "2026-12-01T10:30:19.443Z",
     "updated_at": "2026-12-01T10:33:56.591Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ZYAU",
     "market_capacity": "101262000.000"
   }
@@ -34616,7 +34616,7 @@
     "created_at": "2026-12-01T10:30:19.525Z",
     "updated_at": "2026-12-01T10:33:56.651Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:UTIP",
     "market_capacity": "98875800.000"
   }
@@ -34700,7 +34700,7 @@
     "created_at": "2026-12-01T10:30:19.655Z",
     "updated_at": "2026-12-01T10:33:56.745Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CNEW",
     "market_capacity": "94340500.000"
   }
@@ -34756,7 +34756,7 @@
     "created_at": "2026-12-01T10:30:19.764Z",
     "updated_at": "2026-12-01T10:33:56.821Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GGOV",
     "market_capacity": "92756200.000"
   }
@@ -34854,7 +34854,7 @@
     "created_at": "2026-12-01T10:30:20.012Z",
     "updated_at": "2026-12-01T10:33:57.001Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HEUR",
     "market_capacity": "87545700.000"
   }
@@ -34868,7 +34868,7 @@
     "created_at": "2026-12-01T10:30:20.074Z",
     "updated_at": "2026-12-01T10:33:57.042Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IIGF",
     "market_capacity": "86191300.000"
   }
@@ -34882,7 +34882,7 @@
     "created_at": "2026-12-01T10:30:20.134Z",
     "updated_at": "2026-12-01T10:33:57.084Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GROW",
     "market_capacity": "85477800.000"
   }
@@ -34896,7 +34896,7 @@
     "created_at": "2026-12-01T10:30:20.164Z",
     "updated_at": "2026-12-01T10:33:57.110Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QFN",
     "market_capacity": "85230300.000"
   }
@@ -34938,7 +34938,7 @@
     "created_at": "2026-12-01T10:30:20.693Z",
     "updated_at": "2026-12-01T10:33:57.496Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SNAS",
     "market_capacity": "83603800.000"
   }
@@ -34980,7 +34980,7 @@
     "created_at": "2026-12-01T10:30:20.768Z",
     "updated_at": "2026-12-01T10:33:57.552Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DCOR",
     "market_capacity": "82367100.000"
   }
@@ -34994,7 +34994,7 @@
     "created_at": "2026-12-01T10:30:20.811Z",
     "updated_at": "2026-12-01T10:33:57.582Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ESPO",
     "market_capacity": "81822900.000"
   }
@@ -35036,7 +35036,7 @@
     "created_at": "2026-12-01T10:30:20.868Z",
     "updated_at": "2026-12-01T10:33:57.620Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JREG",
     "market_capacity": "80949500.000"
   }
@@ -35064,7 +35064,7 @@
     "created_at": "2026-12-01T10:30:20.898Z",
     "updated_at": "2026-12-01T10:33:57.640Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GNDQ",
     "market_capacity": "80515700.000"
   }
@@ -35078,7 +35078,7 @@
     "created_at": "2026-12-01T10:30:20.918Z",
     "updated_at": "2026-12-01T10:33:57.650Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VTEK",
     "market_capacity": "80266000.000"
   }
@@ -35092,7 +35092,7 @@
     "created_at": "2026-12-01T10:30:20.948Z",
     "updated_at": "2026-12-01T10:33:57.669Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FOOD",
     "market_capacity": "79936300.000"
   }
@@ -35162,7 +35162,7 @@
     "created_at": "2026-12-01T10:30:21.063Z",
     "updated_at": "2026-12-01T10:33:57.756Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MKAX",
     "market_capacity": "77962000.000"
   }
@@ -35190,7 +35190,7 @@
     "created_at": "2026-12-01T10:30:21.094Z",
     "updated_at": "2026-12-01T10:33:57.777Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ERTH",
     "market_capacity": "77342600.000"
   }
@@ -35204,7 +35204,7 @@
     "created_at": "2026-12-01T10:30:21.108Z",
     "updated_at": "2026-12-01T10:33:57.788Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FTPG",
     "market_capacity": "77150600.000"
   }
@@ -35218,7 +35218,7 @@
     "created_at": "2026-12-01T10:30:21.123Z",
     "updated_at": "2026-12-01T10:33:57.799Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SLVM",
     "market_capacity": "77052800.000"
   }
@@ -35260,7 +35260,7 @@
     "created_at": "2026-12-01T10:30:21.178Z",
     "updated_at": "2026-12-01T10:33:57.844Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:XASG",
     "market_capacity": "75561300.000"
   }
@@ -35288,7 +35288,7 @@
     "created_at": "2026-12-01T10:30:21.206Z",
     "updated_at": "2026-12-01T10:33:57.863Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CORE",
     "market_capacity": "75346800.000"
   }
@@ -35316,7 +35316,7 @@
     "created_at": "2026-12-01T10:30:21.282Z",
     "updated_at": "2026-12-01T10:33:57.912Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ZYUS",
     "market_capacity": "74010800.000"
   }
@@ -35330,7 +35330,7 @@
     "created_at": "2026-12-01T10:30:21.297Z",
     "updated_at": "2026-12-01T10:33:57.922Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GOAT",
     "market_capacity": "73914200.000"
   }
@@ -35344,7 +35344,7 @@
     "created_at": "2026-12-01T10:30:22.959Z",
     "updated_at": "2026-12-01T10:33:59.021Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AEBD",
     "market_capacity": "73137900.000"
   }
@@ -35358,7 +35358,7 @@
     "created_at": "2026-12-01T10:30:22.989Z",
     "updated_at": "2026-12-01T10:33:59.049Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DGPR",
     "market_capacity": "72550000.000"
   }
@@ -35386,7 +35386,7 @@
     "created_at": "2026-12-01T10:30:23.066Z",
     "updated_at": "2026-12-01T10:33:59.109Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GPEQ",
     "market_capacity": "71307900.000"
   }
@@ -35414,7 +35414,7 @@
     "created_at": "2026-12-01T10:30:23.175Z",
     "updated_at": "2026-12-01T10:33:59.185Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VEFI",
     "market_capacity": "70366800.000"
   }
@@ -35428,7 +35428,7 @@
     "created_at": "2026-12-01T10:30:23.193Z",
     "updated_at": "2026-12-01T10:33:59.196Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VIHY",
     "market_capacity": "70282300.000"
   }
@@ -35470,7 +35470,7 @@
     "created_at": "2026-12-01T10:30:23.246Z",
     "updated_at": "2026-12-01T10:33:59.227Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HLTH",
     "market_capacity": "69830700.000"
   }
@@ -35484,7 +35484,7 @@
     "created_at": "2026-12-01T10:30:23.264Z",
     "updated_at": "2026-12-01T10:33:59.236Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CLNE",
     "market_capacity": "69723600.000"
   }
@@ -35526,7 +35526,7 @@
     "created_at": "2026-12-01T10:30:23.329Z",
     "updated_at": "2026-12-01T10:33:59.302Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DRGN",
     "market_capacity": "68807100.000"
   }
@@ -35568,7 +35568,7 @@
     "created_at": "2026-12-01T10:30:23.410Z",
     "updated_at": "2026-12-01T10:33:59.381Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IHEB",
     "market_capacity": "68088800.000"
   }
@@ -35582,7 +35582,7 @@
     "created_at": "2026-12-01T10:30:23.442Z",
     "updated_at": "2026-12-01T10:33:59.407Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IISV",
     "market_capacity": "67627200.000"
   }
@@ -35596,7 +35596,7 @@
     "created_at": "2026-12-01T10:30:23.459Z",
     "updated_at": "2026-12-01T10:33:59.419Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WVOL",
     "market_capacity": "67618000.000"
   }
@@ -35624,7 +35624,7 @@
     "created_at": "2026-12-01T10:30:23.539Z",
     "updated_at": "2026-12-01T10:33:59.477Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ISLM",
     "market_capacity": "66920800.000"
   }
@@ -35666,7 +35666,7 @@
     "created_at": "2026-12-01T10:30:23.621Z",
     "updated_at": "2026-12-01T10:33:59.533Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:INIF",
     "market_capacity": "66001600.000"
   }
@@ -35722,7 +35722,7 @@
     "created_at": "2026-12-01T10:30:23.718Z",
     "updated_at": "2026-12-01T10:33:59.622Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ETPMPT",
     "market_capacity": "64598600.000"
   }
@@ -35792,7 +35792,7 @@
     "created_at": "2026-12-01T10:30:24.342Z",
     "updated_at": "2026-12-01T10:34:00.112Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:INES",
     "market_capacity": "61395200.000"
   }
@@ -35834,7 +35834,7 @@
     "created_at": "2026-12-01T10:30:24.445Z",
     "updated_at": "2026-12-01T10:34:00.187Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PIXX",
     "market_capacity": "59192100.000"
   }
@@ -35848,7 +35848,7 @@
     "created_at": "2026-12-01T10:30:24.460Z",
     "updated_at": "2026-12-01T10:34:00.197Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GCAP",
     "market_capacity": "59040400.000"
   }
@@ -35946,7 +35946,7 @@
     "created_at": "2026-12-01T10:30:24.714Z",
     "updated_at": "2026-12-01T10:34:00.406Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VDIF",
     "market_capacity": "54543600.000"
   }
@@ -35960,7 +35960,7 @@
     "created_at": "2026-12-01T10:30:24.744Z",
     "updated_at": "2026-12-01T10:34:00.430Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:5GOV",
     "market_capacity": "54485500.000"
   }
@@ -35988,7 +35988,7 @@
     "created_at": "2026-12-01T10:30:24.789Z",
     "updated_at": "2026-12-01T10:34:00.460Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IBIT",
     "market_capacity": "53744200.000"
   }
@@ -36016,7 +36016,7 @@
     "created_at": "2026-12-01T10:30:24.832Z",
     "updated_at": "2026-12-01T10:34:00.493Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SWTZ",
     "market_capacity": "53624400.000"
   }
@@ -36030,7 +36030,7 @@
     "created_at": "2026-12-01T10:30:24.846Z",
     "updated_at": "2026-12-01T10:34:00.508Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CURE",
     "market_capacity": "53292000.000"
   }
@@ -36044,7 +36044,7 @@
     "created_at": "2026-12-01T10:30:24.860Z",
     "updated_at": "2026-12-01T10:34:00.519Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BOND",
     "market_capacity": "53105300.000"
   }
@@ -36058,7 +36058,7 @@
     "created_at": "2026-12-01T10:30:25.217Z",
     "updated_at": "2026-12-01T10:34:00.840Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RSM",
     "market_capacity": "52566500.000"
   }
@@ -36072,7 +36072,7 @@
     "created_at": "2026-12-01T10:30:25.232Z",
     "updated_at": "2026-12-01T10:34:00.851Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LNAS",
     "market_capacity": "52524300.000"
   }
@@ -36114,7 +36114,7 @@
     "created_at": "2026-12-01T10:30:25.301Z",
     "updated_at": "2026-12-01T10:34:00.901Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WAVE",
     "market_capacity": "51014200.000"
   }
@@ -36128,7 +36128,7 @@
     "created_at": "2026-12-01T10:30:25.333Z",
     "updated_at": "2026-12-01T10:34:00.919Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DGGF",
     "market_capacity": "50865800.000"
   }
@@ -36142,7 +36142,7 @@
     "created_at": "2026-12-01T10:30:25.349Z",
     "updated_at": "2026-12-01T10:34:00.927Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AECV",
     "market_capacity": "50862000.000"
   }
@@ -36170,7 +36170,7 @@
     "created_at": "2026-12-01T10:30:25.379Z",
     "updated_at": "2026-12-01T10:34:00.944Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AVTE",
     "market_capacity": "50656500.000"
   }
@@ -36212,7 +36212,7 @@
     "created_at": "2026-12-01T10:30:25.444Z",
     "updated_at": "2026-12-01T10:34:00.996Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CGUN",
     "market_capacity": "49811300.000"
   }
@@ -36254,7 +36254,7 @@
     "created_at": "2026-12-01T10:30:25.539Z",
     "updated_at": "2026-12-01T10:34:01.069Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQYM",
     "market_capacity": "49187600.000"
   }
@@ -36282,7 +36282,7 @@
     "created_at": "2026-12-01T10:30:25.621Z",
     "updated_at": "2026-12-01T10:34:01.124Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VNGS",
     "market_capacity": "48646300.000"
   }
@@ -36296,7 +36296,7 @@
     "created_at": "2026-12-01T10:30:25.699Z",
     "updated_at": "2026-12-01T10:34:01.215Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:USD",
     "market_capacity": "47332700.000"
   }
@@ -36310,7 +36310,7 @@
     "created_at": "2026-12-01T10:30:25.713Z",
     "updated_at": "2026-12-01T10:34:01.224Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GECV",
     "market_capacity": "47065800.000"
   }
@@ -36436,7 +36436,7 @@
     "created_at": "2026-12-01T10:30:26.410Z",
     "updated_at": "2026-12-01T10:34:03.056Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GMVW",
     "market_capacity": "45089000.000"
   }
@@ -36506,7 +36506,7 @@
     "created_at": "2026-12-01T10:30:26.596Z",
     "updated_at": "2026-12-01T10:34:03.202Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WRLD",
     "market_capacity": "43402400.000"
   }
@@ -36534,7 +36534,7 @@
     "created_at": "2026-12-01T10:30:26.636Z",
     "updated_at": "2026-12-01T10:34:03.237Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QMAX",
     "market_capacity": "43217400.000"
   }
@@ -36548,7 +36548,7 @@
     "created_at": "2026-12-01T10:30:26.650Z",
     "updated_at": "2026-12-01T10:34:03.248Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SLD",
     "market_capacity": "43197800.000"
   }
@@ -36562,7 +36562,7 @@
     "created_at": "2026-12-01T10:30:26.664Z",
     "updated_at": "2026-12-01T10:34:03.258Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PAVE",
     "market_capacity": "43066400.000"
   }
@@ -36618,7 +36618,7 @@
     "created_at": "2026-12-01T10:30:26.737Z",
     "updated_at": "2026-12-01T10:34:03.317Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GAME",
     "market_capacity": "42811200.000"
   }
@@ -36744,7 +36744,7 @@
     "created_at": "2026-12-01T10:30:27.014Z",
     "updated_at": "2026-12-01T10:34:03.485Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RCKT",
     "market_capacity": "41653000.000"
   }
@@ -36786,7 +36786,7 @@
     "created_at": "2026-12-01T10:30:27.446Z",
     "updated_at": "2026-12-01T10:34:04.013Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EQU",
     "market_capacity": "41241400.000"
   }
@@ -36800,7 +36800,7 @@
     "created_at": "2026-12-01T10:30:27.474Z",
     "updated_at": "2026-12-01T10:34:04.035Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AQTY",
     "market_capacity": "41118300.000"
   }
@@ -36814,7 +36814,7 @@
     "created_at": "2026-12-01T10:30:27.487Z",
     "updated_at": "2026-12-01T10:34:04.046Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DVDY",
     "market_capacity": "41118300.000"
   }
@@ -36842,7 +36842,7 @@
     "created_at": "2026-12-01T10:30:27.555Z",
     "updated_at": "2026-12-01T10:34:04.097Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RIIF",
     "market_capacity": "40456100.000"
   }
@@ -36884,7 +36884,7 @@
     "created_at": "2026-12-01T10:30:27.624Z",
     "updated_at": "2026-12-01T10:34:04.148Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:G200",
     "market_capacity": "39704800.000"
   }
@@ -36912,7 +36912,7 @@
     "created_at": "2026-12-01T10:30:27.651Z",
     "updated_at": "2026-12-01T10:34:04.166Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IUSG",
     "market_capacity": "39528400.000"
   }
@@ -36926,7 +36926,7 @@
     "created_at": "2026-12-01T10:30:27.664Z",
     "updated_at": "2026-12-01T10:34:04.176Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RMBS",
     "market_capacity": "39527100.000"
   }
@@ -36954,7 +36954,7 @@
     "created_at": "2026-12-01T10:30:27.709Z",
     "updated_at": "2026-12-01T10:34:04.211Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CLDD",
     "market_capacity": "39375800.000"
   }
@@ -36982,7 +36982,7 @@
     "created_at": "2026-12-01T10:30:27.736Z",
     "updated_at": "2026-12-01T10:34:04.234Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QBTC",
     "market_capacity": "39205500.000"
   }
@@ -37094,7 +37094,7 @@
     "created_at": "2026-12-01T10:30:28.040Z",
     "updated_at": "2026-12-01T10:34:04.527Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQHG",
     "market_capacity": "37192500.000"
   }
@@ -37122,7 +37122,7 @@
     "created_at": "2026-12-01T10:30:28.070Z",
     "updated_at": "2026-12-01T10:34:04.548Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:OZF",
     "market_capacity": "36973200.000"
   }
@@ -37150,7 +37150,7 @@
     "created_at": "2026-12-01T10:30:28.453Z",
     "updated_at": "2026-12-01T10:34:05.018Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JRHG",
     "market_capacity": "36540700.000"
   }
@@ -37164,7 +37164,7 @@
     "created_at": "2026-12-01T10:30:28.466Z",
     "updated_at": "2026-12-01T10:34:05.030Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ALFA",
     "market_capacity": "36381500.000"
   }
@@ -37262,7 +37262,7 @@
     "created_at": "2026-12-01T10:30:28.648Z",
     "updated_at": "2026-12-01T10:34:05.266Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HGEN",
     "market_capacity": "35472000.000"
   }
@@ -37346,7 +37346,7 @@
     "created_at": "2026-12-01T10:30:28.823Z",
     "updated_at": "2026-12-01T10:34:05.486Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BTXX",
     "market_capacity": "33855200.000"
   }
@@ -37416,7 +37416,7 @@
     "created_at": "2026-12-01T10:30:28.915Z",
     "updated_at": "2026-12-01T10:34:05.574Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MVOL",
     "market_capacity": "33374000.000"
   }
@@ -37430,7 +37430,7 @@
     "created_at": "2026-12-01T10:30:28.928Z",
     "updated_at": "2026-12-01T10:34:05.584Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CETF",
     "market_capacity": "33246000.000"
   }
@@ -37458,7 +37458,7 @@
     "created_at": "2026-12-01T10:30:28.954Z",
     "updated_at": "2026-12-01T10:34:05.605Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EAFZ",
     "market_capacity": "33038000.000"
   }
@@ -37472,7 +37472,7 @@
     "created_at": "2026-12-01T10:30:29.033Z",
     "updated_at": "2026-12-01T10:34:05.662Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WEMG",
     "market_capacity": "32612900.000"
   }
@@ -37486,7 +37486,7 @@
     "created_at": "2026-12-01T10:30:30.397Z",
     "updated_at": "2026-12-01T10:34:07.005Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CGHE",
     "market_capacity": "32378100.000"
   }
@@ -37500,7 +37500,7 @@
     "created_at": "2026-12-01T10:30:30.446Z",
     "updated_at": "2026-12-01T10:34:07.052Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HGCQ",
     "market_capacity": "32176500.000"
   }
@@ -37570,7 +37570,7 @@
     "created_at": "2026-12-01T10:30:30.544Z",
     "updated_at": "2026-12-01T10:34:07.153Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BUGG",
     "market_capacity": "31387500.000"
   }
@@ -37598,7 +37598,7 @@
     "created_at": "2026-12-01T10:30:30.572Z",
     "updated_at": "2026-12-01T10:34:07.173Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BEAR",
     "market_capacity": "31079500.000"
   }
@@ -37654,7 +37654,7 @@
     "created_at": "2026-12-01T10:30:30.689Z",
     "updated_at": "2026-12-01T10:34:07.260Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FASI",
     "market_capacity": "30463700.000"
   }
@@ -37668,7 +37668,7 @@
     "created_at": "2026-12-01T10:30:30.704Z",
     "updated_at": "2026-12-01T10:34:07.271Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DBBF",
     "market_capacity": "30342500.000"
   }
@@ -37682,7 +37682,7 @@
     "created_at": "2026-12-01T10:30:30.717Z",
     "updated_at": "2026-12-01T10:34:07.281Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MHOT",
     "market_capacity": "30290200.000"
   }
@@ -37696,7 +37696,7 @@
     "created_at": "2026-12-01T10:30:30.746Z",
     "updated_at": "2026-12-01T10:34:07.327Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:TOLL",
     "market_capacity": "30122400.000"
   }
@@ -37766,7 +37766,7 @@
     "created_at": "2026-12-01T10:30:30.895Z",
     "updated_at": "2026-12-01T10:34:07.437Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HUGE",
     "market_capacity": "29293500.000"
   }
@@ -37794,7 +37794,7 @@
     "created_at": "2026-12-01T10:30:30.949Z",
     "updated_at": "2026-12-01T10:34:07.478Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:H100",
     "market_capacity": "28965500.000"
   }
@@ -37808,7 +37808,7 @@
     "created_at": "2026-12-01T10:30:31.397Z",
     "updated_at": "2026-12-01T10:34:08.135Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:V5AH",
     "market_capacity": "28229600.000"
   }
@@ -37822,7 +37822,7 @@
     "created_at": "2026-12-01T10:30:31.421Z",
     "updated_at": "2026-12-01T10:34:08.159Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IGRO",
     "market_capacity": "28107400.000"
   }
@@ -37850,7 +37850,7 @@
     "created_at": "2026-12-01T10:30:31.446Z",
     "updated_at": "2026-12-01T10:34:08.183Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QYLD",
     "market_capacity": "28047600.000"
   }
@@ -37878,7 +37878,7 @@
     "created_at": "2026-12-01T10:30:31.539Z",
     "updated_at": "2026-12-01T10:34:08.273Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VFLT",
     "market_capacity": "27550000.000"
   }
@@ -37906,7 +37906,7 @@
     "created_at": "2026-12-01T10:30:31.567Z",
     "updated_at": "2026-12-01T10:34:08.297Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RSSL",
     "market_capacity": "27529800.000"
   }
@@ -38060,7 +38060,7 @@
     "created_at": "2026-12-01T10:30:31.823Z",
     "updated_at": "2026-12-01T10:34:08.530Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CFLO",
     "market_capacity": "26107900.000"
   }
@@ -38074,7 +38074,7 @@
     "created_at": "2026-12-01T10:30:31.847Z",
     "updated_at": "2026-12-01T10:34:08.551Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AUST",
     "market_capacity": "26030000.000"
   }
@@ -38102,7 +38102,7 @@
     "created_at": "2026-12-01T10:30:31.889Z",
     "updated_at": "2026-12-01T10:34:08.587Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QETH",
     "market_capacity": "25750300.000"
   }
@@ -38116,7 +38116,7 @@
     "created_at": "2026-12-01T10:30:31.902Z",
     "updated_at": "2026-12-01T10:34:08.596Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RQAV",
     "market_capacity": "25603200.000"
   }
@@ -38130,7 +38130,7 @@
     "created_at": "2026-12-01T10:30:31.914Z",
     "updated_at": "2026-12-01T10:34:08.606Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQWS",
     "market_capacity": "25461600.000"
   }
@@ -38144,7 +38144,7 @@
     "created_at": "2026-12-01T10:30:31.926Z",
     "updated_at": "2026-12-01T10:34:08.616Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EARN",
     "market_capacity": "25458800.000"
   }
@@ -38172,7 +38172,7 @@
     "created_at": "2026-12-01T10:30:31.948Z",
     "updated_at": "2026-12-01T10:34:08.634Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EIGA",
     "market_capacity": "25419300.000"
   }
@@ -38186,7 +38186,7 @@
     "created_at": "2026-12-01T10:30:31.972Z",
     "updated_at": "2026-12-01T10:34:08.652Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SSO",
     "market_capacity": "25383700.000"
   }
@@ -38214,7 +38214,7 @@
     "created_at": "2026-12-01T10:30:32.324Z",
     "updated_at": "2026-12-01T10:34:09.193Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IBAL",
     "market_capacity": "25325200.000"
   }
@@ -38298,7 +38298,7 @@
     "created_at": "2026-12-01T10:30:32.507Z",
     "updated_at": "2026-12-01T10:34:09.433Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WWWW",
     "market_capacity": "24272500.000"
   }
@@ -38382,7 +38382,7 @@
     "created_at": "2026-12-01T10:30:32.627Z",
     "updated_at": "2026-12-01T10:34:09.550Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:A300",
     "market_capacity": "23707500.000"
   }
@@ -38396,7 +38396,7 @@
     "created_at": "2026-12-01T10:30:32.638Z",
     "updated_at": "2026-12-01T10:34:09.564Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JEGA",
     "market_capacity": "23476800.000"
   }
@@ -38620,7 +38620,7 @@
     "created_at": "2026-12-01T10:30:33.459Z",
     "updated_at": "2026-12-01T10:34:11.109Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QNDQ",
     "market_capacity": "20472100.000"
   }
@@ -38662,7 +38662,7 @@
     "created_at": "2026-12-01T10:30:33.551Z",
     "updated_at": "2026-12-01T10:34:11.198Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:S3GO",
     "market_capacity": "19863300.000"
   }
@@ -38676,7 +38676,7 @@
     "created_at": "2026-12-01T10:30:33.562Z",
     "updated_at": "2026-12-01T10:34:11.208Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BEST",
     "market_capacity": "19849900.000"
   }
@@ -38760,7 +38760,7 @@
     "created_at": "2026-12-01T10:30:33.643Z",
     "updated_at": "2026-12-01T10:34:11.275Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VMIN",
     "market_capacity": "19212100.000"
   }
@@ -38774,7 +38774,7 @@
     "created_at": "2026-12-01T10:30:33.654Z",
     "updated_at": "2026-12-01T10:34:11.284Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:LSGE",
     "market_capacity": "19151700.000"
   }
@@ -38816,7 +38816,7 @@
     "created_at": "2026-12-01T10:30:33.712Z",
     "updated_at": "2026-12-01T10:34:11.334Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AUDS",
     "market_capacity": "18965600.000"
   }
@@ -38830,7 +38830,7 @@
     "created_at": "2026-12-01T10:30:33.723Z",
     "updated_at": "2026-12-01T10:34:11.344Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ROAR",
     "market_capacity": "18963000.000"
   }
@@ -38886,7 +38886,7 @@
     "created_at": "2026-12-01T10:30:33.770Z",
     "updated_at": "2026-12-01T10:34:11.382Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FIRE",
     "market_capacity": "18763900.000"
   }
@@ -38914,7 +38914,7 @@
     "created_at": "2026-12-01T10:30:34.217Z",
     "updated_at": "2026-12-01T10:34:12.108Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:US10",
     "market_capacity": "18561700.000"
   }
@@ -38984,7 +38984,7 @@
     "created_at": "2026-12-01T10:30:34.349Z",
     "updated_at": "2026-12-01T10:34:12.236Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:30BB",
     "market_capacity": "18183600.000"
   }
@@ -39068,7 +39068,7 @@
     "created_at": "2026-12-01T10:30:34.481Z",
     "updated_at": "2026-12-01T10:34:12.343Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:1GOV",
     "market_capacity": "17539400.000"
   }
@@ -39180,7 +39180,7 @@
     "created_at": "2026-12-01T10:30:34.651Z",
     "updated_at": "2026-12-01T10:34:12.484Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MFOA",
     "market_capacity": "16995400.000"
   }
@@ -39222,7 +39222,7 @@
     "created_at": "2026-12-01T10:30:34.703Z",
     "updated_at": "2026-12-01T10:34:12.523Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GRIN",
     "market_capacity": "16912300.000"
   }
@@ -39320,7 +39320,7 @@
     "created_at": "2026-12-01T10:30:38.497Z",
     "updated_at": "2026-12-01T10:34:13.142Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:UYLD",
     "market_capacity": "16377400.000"
   }
@@ -39418,7 +39418,7 @@
     "created_at": "2026-12-01T10:30:38.684Z",
     "updated_at": "2026-12-01T10:34:13.289Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JPHQ",
     "market_capacity": "15893200.000"
   }
@@ -39586,7 +39586,7 @@
     "created_at": "2026-12-01T10:30:39.010Z",
     "updated_at": "2026-12-01T10:34:13.527Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AVNG",
     "market_capacity": "15407500.000"
   }
@@ -39726,7 +39726,7 @@
     "created_at": "2026-12-01T10:30:39.214Z",
     "updated_at": "2026-12-01T10:34:13.761Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DRIV",
     "market_capacity": "15012300.000"
   }
@@ -39866,7 +39866,7 @@
     "created_at": "2026-12-01T10:30:39.807Z",
     "updated_at": "2026-12-01T10:34:15.020Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:USHY",
     "market_capacity": "14497800.000"
   }
@@ -39894,7 +39894,7 @@
     "created_at": "2026-12-01T10:30:39.842Z",
     "updated_at": "2026-12-01T10:34:15.042Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:EQIN",
     "market_capacity": "14475100.000"
   }
@@ -39950,7 +39950,7 @@
     "created_at": "2026-12-01T10:30:40.002Z",
     "updated_at": "2026-12-01T10:34:15.461Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VTKH",
     "market_capacity": "14144200.000"
   }
@@ -39992,7 +39992,7 @@
     "created_at": "2026-12-01T10:30:40.082Z",
     "updated_at": "2026-12-01T10:34:15.563Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JNDQ",
     "market_capacity": "14018300.000"
   }
@@ -40034,7 +40034,7 @@
     "created_at": "2026-12-01T10:30:40.146Z",
     "updated_at": "2026-12-01T10:34:15.606Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GWTH",
     "market_capacity": "13870700.000"
   }
@@ -40118,7 +40118,7 @@
     "created_at": "2026-12-01T10:30:40.283Z",
     "updated_at": "2026-12-01T10:34:15.761Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:AGGG",
     "market_capacity": "13613700.000"
   }
@@ -40132,7 +40132,7 @@
     "created_at": "2026-12-01T10:30:40.299Z",
     "updated_at": "2026-12-01T10:34:15.797Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:J100",
     "market_capacity": "13568900.000"
   }
@@ -40244,7 +40244,7 @@
     "created_at": "2026-12-01T10:30:40.890Z",
     "updated_at": "2026-12-01T10:34:16.522Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ZILR",
     "market_capacity": "13147600.000"
   }
@@ -40258,7 +40258,7 @@
     "created_at": "2026-12-01T10:30:40.909Z",
     "updated_at": "2026-12-01T10:34:16.586Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GIVE",
     "market_capacity": "13112200.000"
   }
@@ -40356,7 +40356,7 @@
     "created_at": "2026-12-01T10:30:41.089Z",
     "updated_at": "2026-12-01T10:34:18.017Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ETPMPD",
     "market_capacity": "12882100.000"
   }
@@ -40412,7 +40412,7 @@
     "created_at": "2026-12-01T10:30:41.183Z",
     "updated_at": "2026-12-01T10:34:19.076Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CPPR",
     "market_capacity": "12617000.000"
   }
@@ -40468,7 +40468,7 @@
     "created_at": "2026-12-01T10:30:41.363Z",
     "updated_at": "2026-12-01T10:34:19.900Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:URAN",
     "market_capacity": "12330100.000"
   }
@@ -40566,7 +40566,7 @@
     "created_at": "2026-12-01T10:30:41.947Z",
     "updated_at": "2026-12-01T10:34:20.507Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ALPH",
     "market_capacity": "11958600.000"
   }
@@ -40580,7 +40580,7 @@
     "created_at": "2026-12-01T10:30:41.962Z",
     "updated_at": "2026-12-01T10:34:20.520Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ITEK",
     "market_capacity": "11864300.000"
   }
@@ -40846,7 +40846,7 @@
     "created_at": "2026-12-01T10:30:42.958Z",
     "updated_at": "2026-12-01T10:34:22.237Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GVAL",
     "market_capacity": "10475000.000"
   }
@@ -40930,7 +40930,7 @@
     "created_at": "2026-12-01T10:30:43.140Z",
     "updated_at": "2026-12-01T10:34:22.423Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HJHI",
     "market_capacity": "9988140.000"
   }
@@ -40958,7 +40958,7 @@
     "created_at": "2026-12-01T10:30:43.171Z",
     "updated_at": "2026-12-01T10:34:22.442Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GMTL",
     "market_capacity": "9932320.000"
   }
@@ -41014,7 +41014,7 @@
     "created_at": "2026-12-01T10:30:43.263Z",
     "updated_at": "2026-12-01T10:34:22.505Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JHPI",
     "market_capacity": "9707620.000"
   }
@@ -41042,7 +41042,7 @@
     "created_at": "2026-12-01T10:30:43.350Z",
     "updated_at": "2026-12-01T10:34:22.574Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:COMP",
     "market_capacity": "9543900.000"
   }
@@ -41168,7 +41168,7 @@
     "created_at": "2026-12-01T10:30:43.557Z",
     "updated_at": "2026-12-01T10:34:22.762Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RNV",
     "market_capacity": "8988700.000"
   }
@@ -41336,7 +41336,7 @@
     "created_at": "2026-12-01T10:30:44.189Z",
     "updated_at": "2026-12-01T10:34:23.370Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ADEF",
     "market_capacity": "8341660.000"
   }
@@ -41490,7 +41490,7 @@
     "created_at": "2026-12-01T10:30:44.455Z",
     "updated_at": "2026-12-01T10:34:23.563Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FSCF",
     "market_capacity": "8053950.000"
   }
@@ -41714,7 +41714,7 @@
     "created_at": "2026-12-01T10:30:45.282Z",
     "updated_at": "2026-12-01T10:34:24.454Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FIIN",
     "market_capacity": "7509820.000"
   }
@@ -41742,7 +41742,7 @@
     "created_at": "2026-12-01T10:30:45.312Z",
     "updated_at": "2026-12-01T10:34:24.492Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FCAP",
     "market_capacity": "7488490.000"
   }
@@ -41770,7 +41770,7 @@
     "created_at": "2026-12-01T10:30:45.366Z",
     "updated_at": "2026-12-01T10:34:24.566Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MHM",
     "market_capacity": "7442400.000"
   }
@@ -41994,7 +41994,7 @@
     "created_at": "2026-12-01T10:30:46.208Z",
     "updated_at": "2026-12-01T10:34:25.397Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SVNP",
     "market_capacity": "6707980.000"
   }
@@ -42008,7 +42008,7 @@
     "created_at": "2026-12-01T10:30:46.224Z",
     "updated_at": "2026-12-01T10:34:25.411Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HMND",
     "market_capacity": "6673600.000"
   }
@@ -42064,7 +42064,7 @@
     "created_at": "2026-12-01T10:30:46.345Z",
     "updated_at": "2026-12-01T10:34:25.532Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:YANK",
     "market_capacity": "6554770.000"
   }
@@ -42078,7 +42078,7 @@
     "created_at": "2026-12-01T10:30:46.396Z",
     "updated_at": "2026-12-01T10:34:25.581Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GGAB",
     "market_capacity": "6486500.000"
   }
@@ -42162,7 +42162,7 @@
     "created_at": "2026-12-01T10:30:46.513Z",
     "updated_at": "2026-12-01T10:34:25.698Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JGLO",
     "market_capacity": "6375120.000"
   }
@@ -42190,7 +42190,7 @@
     "created_at": "2026-12-01T10:30:46.540Z",
     "updated_at": "2026-12-01T10:34:25.727Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:QNTM",
     "market_capacity": "6319000.000"
   }
@@ -42288,7 +42288,7 @@
     "created_at": "2026-12-01T10:30:46.709Z",
     "updated_at": "2026-12-01T10:34:25.931Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JHGA",
     "market_capacity": "6117260.000"
   }
@@ -42386,7 +42386,7 @@
     "created_at": "2026-12-01T10:30:47.164Z",
     "updated_at": "2026-12-01T10:34:26.644Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:28BB",
     "market_capacity": "5979820.000"
   }
@@ -42498,7 +42498,7 @@
     "created_at": "2026-12-01T10:30:47.353Z",
     "updated_at": "2026-12-01T10:34:26.877Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:OZXX",
     "market_capacity": "5790540.000"
   }
@@ -42540,7 +42540,7 @@
     "created_at": "2026-12-01T10:30:47.420Z",
     "updated_at": "2026-12-01T10:34:26.969Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MOON",
     "market_capacity": "5704200.000"
   }
@@ -42610,7 +42610,7 @@
     "created_at": "2026-12-01T10:30:47.526Z",
     "updated_at": "2026-12-01T10:34:27.453Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SKUK",
     "market_capacity": "5522250.000"
   }
@@ -42638,7 +42638,7 @@
     "created_at": "2026-12-01T10:30:47.555Z",
     "updated_at": "2026-12-01T10:34:27.530Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SMHG",
     "market_capacity": "5486950.000"
   }
@@ -42834,7 +42834,7 @@
     "created_at": "2026-12-01T10:30:48.196Z",
     "updated_at": "2026-12-01T10:34:29.564Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GOOD",
     "market_capacity": "5089580.000"
   }
@@ -43044,7 +43044,7 @@
     "created_at": "2026-12-01T10:30:48.605Z",
     "updated_at": "2026-12-01T10:34:30.896Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VHGR",
     "market_capacity": "4484680.000"
   }
@@ -43086,7 +43086,7 @@
     "created_at": "2026-12-01T10:30:48.657Z",
     "updated_at": "2026-12-01T10:34:30.977Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:29BB",
     "market_capacity": "4445780.000"
   }
@@ -43114,7 +43114,7 @@
     "created_at": "2026-12-01T10:30:48.703Z",
     "updated_at": "2026-12-01T10:34:31.050Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:TCAP",
     "market_capacity": "4427430.000"
   }
@@ -43156,7 +43156,7 @@
     "created_at": "2026-12-01T10:30:48.753Z",
     "updated_at": "2026-12-01T10:34:31.245Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BDCI",
     "market_capacity": "4331930.000"
   }
@@ -43170,7 +43170,7 @@
     "created_at": "2026-12-01T10:30:49.133Z",
     "updated_at": "2026-12-01T10:34:31.690Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JHLO",
     "market_capacity": "4306250.000"
   }
@@ -43464,7 +43464,7 @@
     "created_at": "2026-12-01T10:30:49.645Z",
     "updated_at": "2026-12-01T10:34:34.302Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:RESM",
     "market_capacity": "3674550.000"
   }
@@ -43534,7 +43534,7 @@
     "created_at": "2026-12-01T10:30:50.077Z",
     "updated_at": "2026-12-01T10:34:35.665Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GGFD",
     "market_capacity": "3532050.000"
   }
@@ -43590,7 +43590,7 @@
     "created_at": "2026-12-01T10:30:50.188Z",
     "updated_at": "2026-12-01T10:34:36.044Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:T3MP",
     "market_capacity": "3418200.000"
   }
@@ -43674,7 +43674,7 @@
     "created_at": "2026-12-01T10:30:50.319Z",
     "updated_at": "2026-12-01T10:34:36.297Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DVBA",
     "market_capacity": "3266720.000"
   }
@@ -43716,7 +43716,7 @@
     "created_at": "2026-12-01T10:30:50.394Z",
     "updated_at": "2026-12-01T10:34:36.598Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GRPA",
     "market_capacity": "3208400.000"
   }
@@ -43744,7 +43744,7 @@
     "created_at": "2026-12-01T10:30:50.444Z",
     "updated_at": "2026-12-01T10:34:36.654Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQXS",
     "market_capacity": "3163220.000"
   }
@@ -43758,7 +43758,7 @@
     "created_at": "2026-12-01T10:30:50.457Z",
     "updated_at": "2026-12-01T10:34:36.671Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:USIG",
     "market_capacity": "3131410.000"
   }
@@ -43786,7 +43786,7 @@
     "created_at": "2026-12-01T10:30:50.508Z",
     "updated_at": "2026-12-01T10:34:36.746Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:WYNC",
     "market_capacity": "3094140.000"
   }
@@ -43800,7 +43800,7 @@
     "created_at": "2026-12-01T10:30:50.521Z",
     "updated_at": "2026-12-01T10:34:36.765Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ISMD",
     "market_capacity": "3091200.000"
   }
@@ -43814,7 +43814,7 @@
     "created_at": "2026-12-01T10:30:50.533Z",
     "updated_at": "2026-12-01T10:34:36.781Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:31BB",
     "market_capacity": "3048000.000"
   }
@@ -43842,7 +43842,7 @@
     "created_at": "2026-12-01T10:30:50.560Z",
     "updated_at": "2026-12-01T10:34:36.813Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VGRO",
     "market_capacity": "2954180.000"
   }
@@ -43856,7 +43856,7 @@
     "created_at": "2026-12-01T10:30:50.624Z",
     "updated_at": "2026-12-01T10:34:36.885Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FHCO",
     "market_capacity": "2900570.000"
   }
@@ -43912,7 +43912,7 @@
     "created_at": "2026-12-01T10:30:51.049Z",
     "updated_at": "2026-12-01T10:34:37.448Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DVGR",
     "market_capacity": "2777040.000"
   }
@@ -43926,7 +43926,7 @@
     "created_at": "2026-12-01T10:30:51.061Z",
     "updated_at": "2026-12-01T10:34:37.462Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DVHG",
     "market_capacity": "2769330.000"
   }
@@ -43954,7 +43954,7 @@
     "created_at": "2026-12-01T10:30:51.167Z",
     "updated_at": "2026-12-01T10:34:37.641Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:FUTR",
     "market_capacity": "2643000.000"
   }
@@ -44122,7 +44122,7 @@
     "created_at": "2026-12-01T10:30:51.388Z",
     "updated_at": "2026-12-01T10:34:38.143Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ULTB",
     "market_capacity": "2332700.000"
   }
@@ -44136,7 +44136,7 @@
     "created_at": "2026-12-01T10:30:51.400Z",
     "updated_at": "2026-12-01T10:34:38.159Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BBFD",
     "market_capacity": "2306970.000"
   }
@@ -44178,7 +44178,7 @@
     "created_at": "2026-12-01T10:30:51.482Z",
     "updated_at": "2026-12-01T10:34:38.282Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:TIR2",
     "market_capacity": "2044800.000"
   }
@@ -44220,7 +44220,7 @@
     "created_at": "2026-12-01T10:30:51.540Z",
     "updated_at": "2026-12-01T10:34:38.347Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DCRD",
     "market_capacity": "2006780.000"
   }
@@ -44234,7 +44234,7 @@
     "created_at": "2026-12-01T10:30:51.552Z",
     "updated_at": "2026-12-01T10:34:38.362Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SBSL",
     "market_capacity": "1995650.000"
   }
@@ -44248,7 +44248,7 @@
     "created_at": "2026-12-01T10:30:51.567Z",
     "updated_at": "2026-12-01T10:34:38.375Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JPOZ",
     "market_capacity": "1976800.000"
   }
@@ -44262,7 +44262,7 @@
     "created_at": "2026-12-01T10:30:51.871Z",
     "updated_at": "2026-12-01T10:34:38.682Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SPHX",
     "market_capacity": "1800980.000"
   }
@@ -44290,7 +44290,7 @@
     "created_at": "2026-12-01T10:30:51.920Z",
     "updated_at": "2026-12-01T10:34:38.740Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:SBHI",
     "market_capacity": "1706250.000"
   }
@@ -44304,7 +44304,7 @@
     "created_at": "2026-12-01T10:30:51.944Z",
     "updated_at": "2026-12-01T10:34:38.765Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:ASAO",
     "market_capacity": "1591150.000"
   }
@@ -44318,7 +44318,7 @@
     "created_at": "2026-12-01T10:30:51.958Z",
     "updated_at": "2026-12-01T10:34:38.794Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GFXD",
     "market_capacity": "1558640.000"
   }
@@ -44332,7 +44332,7 @@
     "created_at": "2026-12-01T10:30:51.970Z",
     "updated_at": "2026-12-01T10:34:38.807Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MQFI",
     "market_capacity": "1541400.000"
   }
@@ -44346,7 +44346,7 @@
     "created_at": "2026-12-01T10:30:51.981Z",
     "updated_at": "2026-12-01T10:34:38.823Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:NRES",
     "market_capacity": "1540800.000"
   }
@@ -44374,7 +44374,7 @@
     "created_at": "2026-12-01T10:30:52.028Z",
     "updated_at": "2026-12-01T10:34:38.909Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:BBAB",
     "market_capacity": "1377520.000"
   }
@@ -44402,7 +44402,7 @@
     "created_at": "2026-12-01T10:30:52.064Z",
     "updated_at": "2026-12-01T10:34:38.956Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:MTAL",
     "market_capacity": "1302000.000"
   }
@@ -44416,7 +44416,7 @@
     "created_at": "2026-12-01T10:30:52.098Z",
     "updated_at": "2026-12-01T10:34:38.996Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VBAL",
     "market_capacity": "1230000.000"
   }
@@ -44430,7 +44430,7 @@
     "created_at": "2026-12-01T10:30:52.121Z",
     "updated_at": "2026-12-01T10:34:39.021Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:VOLT",
     "market_capacity": "1163250.000"
   }
@@ -44444,7 +44444,7 @@
     "created_at": "2026-12-01T10:30:52.133Z",
     "updated_at": "2026-12-01T10:34:39.033Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:IMLC",
     "market_capacity": "1127910.000"
   }
@@ -44458,7 +44458,7 @@
     "created_at": "2026-12-01T10:30:52.145Z",
     "updated_at": "2026-12-01T10:34:39.047Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CHAT",
     "market_capacity": "1086000.000"
   }
@@ -44472,7 +44472,7 @@
     "created_at": "2026-12-01T10:30:52.158Z",
     "updated_at": "2026-12-01T10:34:39.060Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:DTCR",
     "market_capacity": "1076000.000"
   }
@@ -44514,7 +44514,7 @@
     "created_at": "2026-12-01T10:30:52.211Z",
     "updated_at": "2026-12-01T10:34:39.107Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JVLU",
     "market_capacity": "1023000.000"
   }
@@ -44528,7 +44528,7 @@
     "created_at": "2026-12-01T10:30:52.224Z",
     "updated_at": "2026-12-01T10:34:39.119Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JVHU",
     "market_capacity": "1012000.000"
   }
@@ -44542,7 +44542,7 @@
     "created_at": "2026-12-01T10:30:52.237Z",
     "updated_at": "2026-12-01T10:34:39.131Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:GHRP",
     "market_capacity": "948200.000"
   }
@@ -44556,7 +44556,7 @@
     "created_at": "2026-12-01T10:30:52.261Z",
     "updated_at": "2026-12-01T10:34:39.154Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HULK",
     "market_capacity": "770000.000"
   }
@@ -44570,7 +44570,7 @@
     "created_at": "2026-12-01T10:30:52.273Z",
     "updated_at": "2026-12-01T10:34:39.169Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:HTTP",
     "market_capacity": "763000.000"
   }
@@ -44598,7 +44598,7 @@
     "created_at": "2026-12-01T10:30:52.299Z",
     "updated_at": "2026-12-01T10:34:39.195Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:JGBL",
     "market_capacity": "448500.000"
   }
@@ -44626,7 +44626,7 @@
     "created_at": "2026-12-01T10:30:52.369Z",
     "updated_at": "2026-12-01T10:34:39.274Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CIEM",
     "market_capacity": "205274.000"
   }
@@ -44640,7 +44640,7 @@
     "created_at": "2026-12-01T10:30:52.382Z",
     "updated_at": "2026-12-01T10:34:39.288Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:CISB",
     "market_capacity": "204078.000"
   }
@@ -44668,7 +44668,7 @@
     "created_at": "2026-12-01T10:30:52.408Z",
     "updated_at": "2026-12-01T10:34:39.316Z",
     "removed": false,
-    "sector": null,
+    "sector": 284,
     "code": "ASX:PGH1",
     "market_capacity": "147223.000"
   }

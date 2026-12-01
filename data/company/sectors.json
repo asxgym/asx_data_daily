@@ -5658,5 +5658,25 @@
     "tree_id": 10,
     "sector_level": 3
   }
+},
+{
+  "model": "stock.sector",
+  "pk": 284,
+  "fields": {
+    "name": "Unclassified",
+    "full_name": "Unclassified",
+    "parent_sector": null,
+    "created_at": "2026-12-01T12:10:06.088Z",
+    "updated_at": "2026-12-01T12:10:06.088Z",
+    "removed": false,
+    "sector_type": "sector",
+    "sector_id": 273,
+    "sector_index": null,
+    "number_of_companies": 491,
+    "lft": 1,
+    "rght": 2,
+    "tree_id": 12,
+    "sector_level": 0
+  }
 }
 ]
