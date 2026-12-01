@@ -714,7 +714,7 @@
     "sector_index": "XNJ",
     "number_of_companies": 150,
     "lft": 1,
-    "rght": 86,
+    "rght": 90,
     "tree_id": 7,
     "sector_level": 0
   }
@@ -1294,7 +1294,7 @@
     "sector_index": null,
     "number_of_companies": 19,
     "lft": 58,
-    "rght": 85,
+    "rght": 89,
     "tree_id": 7,
     "sector_level": 1
   }
@@ -1434,7 +1434,7 @@
     "sector_index": null,
     "number_of_companies": 4,
     "lft": 71,
-    "rght": 76,
+    "rght": 80,
     "tree_id": 7,
     "sector_level": 2
   }
@@ -1493,8 +1493,8 @@
     "sector_id": 72,
     "sector_index": null,
     "number_of_companies": 7,
-    "lft": 77,
-    "rght": 84,
+    "lft": 81,
+    "rght": 88,
     "tree_id": 7,
     "sector_level": 2
   }
@@ -1513,8 +1513,8 @@
     "sector_id": 73,
     "sector_index": null,
     "number_of_companies": 2,
-    "lft": 78,
-    "rght": 79,
+    "lft": 82,
+    "rght": 83,
     "tree_id": 7,
     "sector_level": 3
   }
@@ -1533,8 +1533,8 @@
     "sector_id": 74,
     "sector_index": null,
     "number_of_companies": 4,
-    "lft": 80,
-    "rght": 81,
+    "lft": 84,
+    "rght": 85,
     "tree_id": 7,
     "sector_level": 3
   }
@@ -1553,8 +1553,8 @@
     "sector_id": 75,
     "sector_index": null,
     "number_of_companies": 1,
-    "lft": 82,
-    "rght": 83,
+    "lft": 86,
+    "rght": 87,
     "tree_id": 7,
     "sector_level": 3
   }
@@ -1574,7 +1574,7 @@
     "sector_index": "XDJ",
     "number_of_companies": 131,
     "lft": 1,
-    "rght": 90,
+    "rght": 92,
     "tree_id": 2,
     "sector_level": 0
   }
@@ -2174,7 +2174,7 @@
     "sector_index": null,
     "number_of_companies": 50,
     "lft": 60,
-    "rght": 89,
+    "rght": 91,
     "tree_id": 2,
     "sector_level": 1
   }
@@ -2274,7 +2274,7 @@
     "sector_index": null,
     "number_of_companies": 4,
     "lft": 69,
-    "rght": 74,
+    "rght": 76,
     "tree_id": 2,
     "sector_level": 2
   }
@@ -2333,8 +2333,8 @@
     "sector_id": 123,
     "sector_index": null,
     "number_of_companies": 26,
-    "lft": 75,
-    "rght": 88,
+    "lft": 77,
+    "rght": 90,
     "tree_id": 2,
     "sector_level": 2
   }
@@ -2353,8 +2353,8 @@
     "sector_id": 124,
     "sector_index": null,
     "number_of_companies": 5,
-    "lft": 76,
-    "rght": 77,
+    "lft": 78,
+    "rght": 79,
     "tree_id": 2,
     "sector_level": 3
   }
@@ -2373,8 +2373,8 @@
     "sector_id": 125,
     "sector_index": null,
     "number_of_companies": 4,
-    "lft": 80,
-    "rght": 81,
+    "lft": 82,
+    "rght": 83,
     "tree_id": 2,
     "sector_level": 3
   }
@@ -2393,8 +2393,8 @@
     "sector_id": 126,
     "sector_index": null,
     "number_of_companies": 1,
-    "lft": 82,
-    "rght": 83,
+    "lft": 84,
+    "rght": 85,
     "tree_id": 2,
     "sector_level": 3
   }
@@ -2413,8 +2413,8 @@
     "sector_id": 127,
     "sector_index": null,
     "number_of_companies": 8,
-    "lft": 86,
-    "rght": 87,
+    "lft": 88,
+    "rght": 89,
     "tree_id": 2,
     "sector_level": 3
   }
@@ -2433,8 +2433,8 @@
     "sector_id": 128,
     "sector_index": null,
     "number_of_companies": 4,
-    "lft": 78,
-    "rght": 79,
+    "lft": 80,
+    "rght": 81,
     "tree_id": 2,
     "sector_level": 3
   }
@@ -2453,8 +2453,8 @@
     "sector_id": 129,
     "sector_index": null,
     "number_of_companies": 4,
-    "lft": 84,
-    "rght": 85,
+    "lft": 86,
+    "rght": 87,
     "tree_id": 2,
     "sector_level": 3
   }
@@ -3294,7 +3294,7 @@
     "sector_index": "XFJ",
     "number_of_companies": 280,
     "lft": 1,
-    "rght": 56,
+    "rght": 60,
     "tree_id": 5,
     "sector_level": 0
   }
@@ -3434,7 +3434,7 @@
     "sector_index": null,
     "number_of_companies": 248,
     "lft": 14,
-    "rght": 41,
+    "rght": 45,
     "tree_id": 5,
     "sector_level": 1
   }
@@ -3454,7 +3454,7 @@
     "sector_index": null,
     "number_of_companies": 74,
     "lft": 29,
-    "rght": 36,
+    "rght": 40,
     "tree_id": 5,
     "sector_level": 2
   }
@@ -3673,8 +3673,8 @@
     "sector_id": 467,
     "sector_index": null,
     "number_of_companies": 1,
-    "lft": 37,
-    "rght": 40,
+    "lft": 41,
+    "rght": 44,
     "tree_id": 5,
     "sector_level": 2
   }
@@ -3693,8 +3693,8 @@
     "sector_id": 468,
     "sector_index": null,
     "number_of_companies": 1,
-    "lft": 38,
-    "rght": 39,
+    "lft": 42,
+    "rght": 43,
     "tree_id": 5,
     "sector_level": 3
   }
@@ -3713,8 +3713,8 @@
     "sector_id": 189,
     "sector_index": null,
     "number_of_companies": 13,
-    "lft": 42,
-    "rght": 55,
+    "lft": 46,
+    "rght": 59,
     "tree_id": 5,
     "sector_level": 1
   }
@@ -3733,8 +3733,8 @@
     "sector_id": 190,
     "sector_index": null,
     "number_of_companies": 13,
-    "lft": 43,
-    "rght": 54,
+    "lft": 47,
+    "rght": 58,
     "tree_id": 5,
     "sector_level": 2
   }
@@ -3753,8 +3753,8 @@
     "sector_id": 191,
     "sector_index": null,
     "number_of_companies": 4,
-    "lft": 44,
-    "rght": 45,
+    "lft": 48,
+    "rght": 49,
     "tree_id": 5,
     "sector_level": 3
   }
@@ -3773,8 +3773,8 @@
     "sector_id": 192,
     "sector_index": null,
     "number_of_companies": 4,
-    "lft": 46,
-    "rght": 47,
+    "lft": 50,
+    "rght": 51,
     "tree_id": 5,
     "sector_level": 3
   }
@@ -3793,8 +3793,8 @@
     "sector_id": 193,
     "sector_index": null,
     "number_of_companies": 1,
-    "lft": 48,
-    "rght": 49,
+    "lft": 52,
+    "rght": 53,
     "tree_id": 5,
     "sector_level": 3
   }
@@ -3813,8 +3813,8 @@
     "sector_id": 194,
     "sector_index": null,
     "number_of_companies": 4,
-    "lft": 50,
-    "rght": 51,
+    "lft": 54,
+    "rght": 55,
     "tree_id": 5,
     "sector_level": 3
   }
@@ -3833,8 +3833,8 @@
     "sector_id": 195,
     "sector_index": null,
     "number_of_companies": 0,
-    "lft": 52,
-    "rght": 53,
+    "lft": 56,
+    "rght": 57,
     "tree_id": 5,
     "sector_level": 3
   }
@@ -4934,7 +4934,7 @@
     "sector_index": "XPJ",
     "number_of_companies": 84,
     "lft": 1,
-    "rght": 36,
+    "rght": 64,
     "tree_id": 10,
     "sector_level": 0
   }
@@ -4954,7 +4954,7 @@
     "sector_index": null,
     "number_of_companies": 84,
     "lft": 2,
-    "rght": 35,
+    "rght": 61,
     "tree_id": 10,
     "sector_level": 1
   }
@@ -5275,6 +5275,386 @@
     "number_of_companies": 5,
     "lft": 32,
     "rght": 33,
+    "tree_id": 10,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 265,
+  "fields": {
+    "name": "Real Estate Management & Development",
+    "full_name": "Real Estate/Real Estate Management & Development",
+    "parent_sector": 247,
+    "created_at": "2026-12-01T10:29:40.764Z",
+    "updated_at": "2026-12-01T10:29:40.769Z",
+    "removed": false,
+    "sector_type": "industry group",
+    "sector_id": 493,
+    "sector_index": null,
+    "number_of_companies": 21,
+    "lft": 62,
+    "rght": 63,
+    "tree_id": 10,
+    "sector_level": 1
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 266,
+  "fields": {
+    "name": "Industrial REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Industrial REITs",
+    "parent_sector": 248,
+    "created_at": "2026-12-01T10:29:40.421Z",
+    "updated_at": "2026-12-01T10:29:40.427Z",
+    "removed": false,
+    "sector_type": "industry",
+    "sector_id": 480,
+    "sector_index": null,
+    "number_of_companies": 4,
+    "lft": 39,
+    "rght": 40,
+    "tree_id": 10,
+    "sector_level": 2
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 267,
+  "fields": {
+    "name": "Hotel & Resort REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Hotel & Resort REITs",
+    "parent_sector": 248,
+    "created_at": "2026-12-01T10:29:40.455Z",
+    "updated_at": "2026-12-01T10:29:40.460Z",
+    "removed": false,
+    "sector_type": "industry",
+    "sector_id": 481,
+    "sector_index": null,
+    "number_of_companies": 0,
+    "lft": 37,
+    "rght": 38,
+    "tree_id": 10,
+    "sector_level": 2
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 268,
+  "fields": {
+    "name": "Office REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Office REITs",
+    "parent_sector": 248,
+    "created_at": "2026-12-01T10:29:40.491Z",
+    "updated_at": "2026-12-01T10:29:40.496Z",
+    "removed": false,
+    "sector_type": "industry",
+    "sector_id": 482,
+    "sector_index": null,
+    "number_of_companies": 6,
+    "lft": 41,
+    "rght": 42,
+    "tree_id": 10,
+    "sector_level": 2
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 269,
+  "fields": {
+    "name": "Health Care REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Health Care REITs",
+    "parent_sector": 248,
+    "created_at": "2026-12-01T10:29:40.523Z",
+    "updated_at": "2026-12-01T10:29:40.529Z",
+    "removed": false,
+    "sector_type": "industry",
+    "sector_id": 483,
+    "sector_index": null,
+    "number_of_companies": 1,
+    "lft": 35,
+    "rght": 36,
+    "tree_id": 10,
+    "sector_level": 2
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 270,
+  "fields": {
+    "name": "Residential REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Residential REITs",
+    "parent_sector": 248,
+    "created_at": "2026-12-01T10:29:40.557Z",
+    "updated_at": "2026-12-01T10:29:40.562Z",
+    "removed": false,
+    "sector_type": "industry",
+    "sector_id": 484,
+    "sector_index": null,
+    "number_of_companies": 2,
+    "lft": 43,
+    "rght": 48,
+    "tree_id": 10,
+    "sector_level": 2
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 271,
+  "fields": {
+    "name": "Retail REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Retail REITs",
+    "parent_sector": 248,
+    "created_at": "2026-12-01T10:29:40.610Z",
+    "updated_at": "2026-12-01T10:29:40.615Z",
+    "removed": false,
+    "sector_type": "industry",
+    "sector_id": 485,
+    "sector_index": null,
+    "number_of_companies": 9,
+    "lft": 49,
+    "rght": 50,
+    "tree_id": 10,
+    "sector_level": 2
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 272,
+  "fields": {
+    "name": "Specialized REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Specialized REITs",
+    "parent_sector": 248,
+    "created_at": "2026-12-01T10:29:40.646Z",
+    "updated_at": "2026-12-01T10:29:40.653Z",
+    "removed": false,
+    "sector_type": "industry",
+    "sector_id": 486,
+    "sector_index": null,
+    "number_of_companies": 4,
+    "lft": 51,
+    "rght": 60,
+    "tree_id": 10,
+    "sector_level": 2
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 273,
+  "fields": {
+    "name": "Cargo Ground Transportation",
+    "full_name": "Industrials/Transportation/Ground Transportation/Cargo Ground Transportation",
+    "parent_sector": 72,
+    "created_at": "2026-12-01T10:29:37.997Z",
+    "updated_at": "2026-12-01T10:29:38.002Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 475,
+    "sector_index": null,
+    "number_of_companies": 1,
+    "lft": 76,
+    "rght": 77,
+    "tree_id": 7,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 274,
+  "fields": {
+    "name": "Passenger Ground Transportation",
+    "full_name": "Industrials/Transportation/Ground Transportation/Passenger Ground Transportation",
+    "parent_sector": 72,
+    "created_at": "2026-12-01T10:29:38.012Z",
+    "updated_at": "2026-12-01T10:29:38.016Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 476,
+    "sector_index": null,
+    "number_of_companies": 3,
+    "lft": 78,
+    "rght": 79,
+    "tree_id": 7,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 275,
+  "fields": {
+    "name": "Broadline Retail",
+    "full_name": "Consumer Discretionary/Consumer Discretionary Distribution & Retail/Broadline Retail/Broadline Retail",
+    "parent_sector": 114,
+    "created_at": "2026-12-01T10:29:38.542Z",
+    "updated_at": "2026-12-01T10:29:38.547Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 477,
+    "sector_index": null,
+    "number_of_companies": 5,
+    "lft": 74,
+    "rght": 75,
+    "tree_id": 2,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 276,
+  "fields": {
+    "name": "Commercial & Residential Mortgage Finance",
+    "full_name": "Financials/Financial Services/Financial Services/Commercial & Residential Mortgage Finance",
+    "parent_sector": 173,
+    "created_at": "2026-12-01T10:29:39.397Z",
+    "updated_at": "2026-12-01T10:29:39.402Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 478,
+    "sector_index": null,
+    "number_of_companies": 6,
+    "lft": 36,
+    "rght": 37,
+    "tree_id": 5,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 277,
+  "fields": {
+    "name": "Transaction & Payment Processing Services",
+    "full_name": "Financials/Financial Services/Financial Services/Transaction & Payment Processing Services",
+    "parent_sector": 173,
+    "created_at": "2026-12-01T10:29:39.412Z",
+    "updated_at": "2026-12-01T10:29:39.417Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 479,
+    "sector_index": null,
+    "number_of_companies": 7,
+    "lft": 38,
+    "rght": 39,
+    "tree_id": 5,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 278,
+  "fields": {
+    "name": "Multi-Family Residential REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Residential REITs/Multi-Family Residential REITs",
+    "parent_sector": 270,
+    "created_at": "2026-12-01T10:29:40.573Z",
+    "updated_at": "2026-12-01T10:29:40.579Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 487,
+    "sector_index": null,
+    "number_of_companies": 2,
+    "lft": 44,
+    "rght": 45,
+    "tree_id": 10,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 279,
+  "fields": {
+    "name": "Single-Family Residential REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Residential REITs/Single-Family Residential REITs",
+    "parent_sector": 270,
+    "created_at": "2026-12-01T10:29:40.592Z",
+    "updated_at": "2026-12-01T10:29:40.598Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 488,
+    "sector_index": null,
+    "number_of_companies": 0,
+    "lft": 46,
+    "rght": 47,
+    "tree_id": 10,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 280,
+  "fields": {
+    "name": "Self-Storage REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Specialized REITs/Self-Storage REITs",
+    "parent_sector": 272,
+    "created_at": "2026-12-01T10:29:40.687Z",
+    "updated_at": "2026-12-01T10:29:40.693Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 489,
+    "sector_index": null,
+    "number_of_companies": 1,
+    "lft": 54,
+    "rght": 55,
+    "tree_id": 10,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 281,
+  "fields": {
+    "name": "Telecom Tower REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Specialized REITs/Telecom Tower REITs",
+    "parent_sector": 272,
+    "created_at": "2026-12-01T10:29:40.707Z",
+    "updated_at": "2026-12-01T10:29:40.712Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 490,
+    "sector_index": null,
+    "number_of_companies": 0,
+    "lft": 56,
+    "rght": 57,
+    "tree_id": 10,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 282,
+  "fields": {
+    "name": "Timber REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Specialized REITs/Timber REITs",
+    "parent_sector": 272,
+    "created_at": "2026-12-01T10:29:40.725Z",
+    "updated_at": "2026-12-01T10:29:40.731Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 491,
+    "sector_index": null,
+    "number_of_companies": 0,
+    "lft": 58,
+    "rght": 59,
+    "tree_id": 10,
+    "sector_level": 3
+  }
+},
+{
+  "model": "stock.sector",
+  "pk": 283,
+  "fields": {
+    "name": "Data Center REITs",
+    "full_name": "Real Estate/Equity Real Estate Investment Trusts (REITs)/Specialized REITs/Data Center REITs",
+    "parent_sector": 272,
+    "created_at": "2026-12-01T10:29:40.745Z",
+    "updated_at": "2026-12-01T10:29:40.750Z",
+    "removed": false,
+    "sector_type": "sub-industry",
+    "sector_id": 492,
+    "sector_index": null,
+    "number_of_companies": 0,
+    "lft": 52,
+    "rght": 53,
     "tree_id": 10,
     "sector_level": 3
   }
