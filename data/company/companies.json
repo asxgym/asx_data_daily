@@ -44714,5 +44714,19 @@
     "code": "ASX:AXM",
     "market_capacity": "13471100.000"
   }
+},
+{
+  "model": "stock.company",
+  "pk": 3195,
+  "fields": {
+    "name": "Powerhouse Capital Partners Ltd (ASX:PCP)",
+    "description": "The Powerhouse Group (ASX:PCP) is a high conviction, speciality investment house with an expanding range of funds management products, advisory",
+    "created_at": "2026-12-04T21:01:09.256Z",
+    "updated_at": "2026-12-04T21:01:09.260Z",
+    "removed": false,
+    "sector": null,
+    "code": "ASX:PCP",
+    "market_capacity": "13763600.000"
+  }
 }
 ]
