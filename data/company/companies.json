@@ -44728,5 +44728,19 @@
     "code": "ASX:PCP",
     "market_capacity": "13763600.000"
   }
+},
+{
+  "model": "stock.company",
+  "pk": 3196,
+  "fields": {
+    "name": "Hornet Minerals Ltd (ASX:HN8)",
+    "description": "Hornet Minerals Ltd  (ASX: HN8) is an Australian-based mineral exploration ineral exploration company focused on building a diversified",
+    "created_at": "2026-12-08T21:00:59.162Z",
+    "updated_at": "2026-12-08T21:00:59.170Z",
+    "removed": false,
+    "sector": null,
+    "code": "ASX:HN8",
+    "market_capacity": "34566100.000"
+  }
 }
 ]
