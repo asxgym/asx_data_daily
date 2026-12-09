@@ -44742,5 +44742,19 @@
     "code": "ASX:HN8",
     "market_capacity": "34566100.000"
   }
+},
+{
+  "model": "stock.company",
+  "pk": 3197,
+  "fields": {
+    "name": "Barrow Hanley Global Share (Hedged) Active ETF (ASX:HEGL)",
+    "description": "Barrow Hanley Global Share (Hedged) Active ETF (ASX:HEGL) aims to provide investors with long-term capital growth through investment in...",
+    "created_at": "2026-12-09T23:35:08.079Z",
+    "updated_at": "2026-12-09T23:35:08.085Z",
+    "removed": false,
+    "sector": null,
+    "code": "ASX:HEGL",
+    "market_capacity": "0.000"
+  }
 }
 ]
